@@ -5475,6 +5475,9 @@ UPDATE creature_template SET MinLevelHealth=2218, MaxLevelHealth=2218 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=2218, MaxLevelHealth=2218 WHERE Entry=12137;
 -- 12150, Riding Kodo (Purple), Level 2, Health: 55 (was HealthMultiplier: 1, MinLevelHealth: 2900, MaxLevelHealth: 3300)
 UPDATE creature_template SET MaxLevelHealth=55 WHERE Entry=12150;
+-- 12152, Voice of Elune, Level 1, [2] MaxHealth: 42, [2] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
+-- [2] Object Guid: Full: 0x20566000200BDE000000320000351FD9 Creature/0 R5528/S50 Map: 1 Entry: 12152 Low: 3481561 (2_5_5_64796_ranshalla-complete-escort.pkt)
+UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=12152;
 -- 12160, Shadowglen Sentinel, Level 65, Health: 7688 (was HealthMultiplier: 1.3, MinLevelHealth: 4000, MaxLevelHealth: 4500)
 UPDATE creature_template SET MinLevelHealth=7688, MaxLevelHealth=7688 WHERE Entry=12160;
 -- 12178, Tortured Druid, Level 55, Health: 2823 (was HealthMultiplier: 1.35, MinLevelHealth: 2830, MaxLevelHealth: 2910)
@@ -5572,6 +5575,9 @@ UPDATE creature_template SET MinLevelHealth=137, MaxLevelHealth=137 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=137, MaxLevelHealth=137 WHERE Entry=12428;
 -- 12430, Grunt Kor'ja, Level 7, [0] MaxHealth: 137, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 258, MaxLevelHealth: 258)
 UPDATE creature_template SET MinLevelHealth=137, MaxLevelHealth=137 WHERE Entry=12430;
+-- 12478, Verdantine Oracle, Level 61, [2] MaxHealth: 62875, [2] ClassId: 2 (was HealthMultiplier: 25, Expansion: 0, MinLevelHealth: 65000, MaxLevelHealth: 65000)
+-- [2] Object Guid: Full: 0x20566000000C2F8000000A0001A31A98 Creature/0 R5528/S10 Map: 0 Entry: 12478 (Verdantine Oracle) Low: 27466392 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=62875, MaxLevelHealth=62875 WHERE Entry=12478;
 -- 12480, Melris Malagan, Level 58, [6] Health: 8613, [6] ClassId: 1 (was HealthMultiplier: 3, Expansion: 0, MinLevelHealth: 6000, MaxLevelHealth: 6000)
 UPDATE creature_template SET MinLevelHealth=8613, MaxLevelHealth=8613 WHERE Entry=12480;
 -- 12481, Justine Demalier, Level 57, [7] Health: 5568, [7] ClassId: 1 (was HealthMultiplier: 2, Expansion: 0, MinLevelHealth: 4800, MaxLevelHealth: 4800)
@@ -5966,8 +5972,8 @@ UPDATE creature_template SET MinLevelHealth=52280, MaxLevelHealth=52280 WHERE En
 UPDATE creature_template SET MinLevelHealth=52280, MaxLevelHealth=52280 WHERE Entry=14754;
 -- 14757, Elder Torntusk, Level 48, Health: 6186 (was HealthMultiplier: 3, MinLevelHealth: 6400, MaxLevelHealth: 6400)
 UPDATE creature_template SET MinLevelHealth=6186, MaxLevelHealth=6186 WHERE Entry=14757;
--- 14834, Hakkar, HpMulti: 270, HealthScalingExpansion: 0, UnitClass: 2 (was HealthMultiplier: 405, Expansion: 0, MinLevelHealth: 1079325, MaxLevelHealth: 1079325)
-UPDATE creature_template SET HealthMultiplier=270, MinLevelHealth=719550, MaxLevelHealth=719550 WHERE Entry=14834;
+-- 14834, Hakkar, Level 63, [1] MaxHealth: 1079325, [1] ClassId: 2, HealthMultiplier 405 is right, HpMulti: 270 is not the health of the spawned creature
+-- [1] Object Guid: Full: 0x20646426A00E7C80000922000075F5F0 Creature/0 R6425/S2338 Map: 309 Entry: 14834 Low: 7730672 (dump_2.5.6.70577_2026-11-12_18-18-22.pkt)
 -- 14850, Gruk, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8000, MaxLevelHealth: 8000)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=14850;
 -- 14857, Erk, Level 2, [2] Health: 55, [2] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 110, MaxLevelHealth: 110)
@@ -6391,12 +6397,18 @@ UPDATE creature_template SET MinLevelHealth=160, MaxLevelHealth=160 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=438, MaxLevelHealth=438 WHERE Entry=16187;
 -- 16189, Skymaster Sunwing, Level 65, [9] Health: 10572, [9] ClassId: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 17742, MaxLevelHealth: 17742)
 UPDATE creature_template SET MinLevelHealth=10572, MaxLevelHealth=10572 WHERE Entry=16189;
+-- 16191, Sathren Azuredawn, Level 30, [5] MaxHealth: 1003, [5] ClassId: 1 (was HealthMultiplier: 1.05, Expansion: 0, MinLevelHealth: 1400, MaxLevelHealth: 1400)
+-- [5] Object Guid: Full: 0x20566042400FCFC00000120000231A98 Creature/0 R5528/S18 Map: 530 Entry: 16191 (Sathren Azuredawn) Low: 2300568 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=1003, MaxLevelHealth=1003 WHERE Entry=16191;
 -- 16192, Skymistress Gloaming, Level 65, [4] Health: 10572, [4] ClassId: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 17742, MaxLevelHealth: 17742)
 UPDATE creature_template SET MinLevelHealth=10572, MaxLevelHealth=10572 WHERE Entry=16192;
 -- 16196, Apothecary Thedra, Level 12, [0] Health: 247, [0] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 170, MaxLevelHealth: 170)
 UPDATE creature_template SET MinLevelHealth=247, MaxLevelHealth=247 WHERE Entry=16196;
 -- 16197, Arcanist Vandril, Level 14, [1] Health: 276, [1] ClassId: 8 (was HealthMultiplier: 1.05, Expansion: 0, MinLevelHealth: 390, MaxLevelHealth: 390)
 UPDATE creature_template SET MinLevelHealth=276, MaxLevelHealth=276 WHERE Entry=16197;
+-- 16198, Apothecary Renzithen, Level 12, [1] MaxHealth: 247, [1] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 290, MaxLevelHealth: 290)
+-- [1] Object Guid: Full: 0x20566042400FD18000001C0000231A97 Creature/0 R5528/S28 Map: 530 Entry: 16198 (Apothecary Renzithen) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=247, MaxLevelHealth=247 WHERE Entry=16198;
 -- 16199, Magister Darenis, Level 13, [1] Health: 273, [1] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 270, MaxLevelHealth: 270)
 UPDATE creature_template SET MinLevelHealth=273, MaxLevelHealth=273 WHERE Entry=16199;
 -- 16200, Deathstalker Rathiel, Level 19, [6] Health: 449, [6] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 450, MaxLevelHealth: 450)
@@ -6718,6 +6730,9 @@ UPDATE creature_template SET MinLevelHealth=7326, MaxLevelHealth=7326 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=315, MaxLevelHealth=315 WHERE Entry=16603;
 -- 16610, Kredis, Level 30, [1] Health: 737, [1] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 2175, MaxLevelHealth: 2175)
 UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=16610;
+-- 16611, Zalle, Level 30, [1] MaxHealth: 737, [1] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4000, MaxLevelHealth: 4000)
+-- [1] Object Guid: Full: 0x20566042401038C00000120000231A98 Creature/0 R5528/S18 Map: 530 Entry: 16611 (Zalle) Low: 2300568 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=16611;
 -- 16612, Velanni, Level 30, [1] Health: 737, [1] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 720, MaxLevelHealth: 720)
 UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=16612;
 -- 16613, Parnis, Level 30, [3] Health: 737, [3] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 381, MaxLevelHealth: 381)
@@ -7311,6 +7326,9 @@ UPDATE creature_template SET MinLevelHealth=156, MaxLevelHealth=156 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=156, MaxLevelHealth=156 WHERE Entry=17246;
 -- 17247, Alliance Logger, Level 10, Health: 198 (was HealthMultiplier: 1, MinLevelHealth: 112, MaxLevelHealth: 149)
 UPDATE creature_template SET MinLevelHealth=198 WHERE Entry=17247;
+-- 17248, Demon Chains, Level 70, [1] MaxHealth: 9780, [1] ClassId: 1 (was HealthMultiplier: 1.4, Expansion: 1, MinLevelHealth: 14000, MaxLevelHealth: 14000)
+-- [1] Object Guid: Full: 0x206474428010D800000EEC00004D7D10 Creature/0 R6429/S3820 Map: 532 Entry: 17248 Low: 5078288 (2.5.5.66567_gruul-mag-kara-full.pkt)
+UPDATE creature_template SET MinLevelHealth=9780, MaxLevelHealth=9780 WHERE Entry=17248;
 -- 17249, Landro Longshot, Level 60, [13] Health: 3052, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 2900, MaxLevelHealth: 2900)
 UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entry=17249;
 -- 17250, Jia, Level 1, [1] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 2900, MaxLevelHealth: 7000)
@@ -7324,6 +7342,9 @@ UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=42, MaxLevelHeal
 -- 17263, Recovering Pilgrim, Level 58, [1] Health: 2297, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 2
 -- 17263, Recovering Pilgrim, Level 59, [0] Health: 2369, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 2200, MaxLevelHealth: 2500)
 UPDATE creature_template SET MinLevelHealth=2297, MaxLevelHealth=2442 WHERE Entry=17263;
+-- 17265, Fiendish Portal, Level 1, [1] MaxHealth: 1, [1] ClassId: 1 (was HealthMultiplier: 0.007, Expansion: 0, MinLevelHealth: 300, MaxLevelHealth: 300)
+-- [1] Object Guid: Full: 0x206474428010DC40000EEC00004D7D01 Creature/0 R6429/S3820 Map: 532 Entry: 17265 Low: 5078273 (2.5.5.66567_gruul-mag-kara-full.pkt)
+UPDATE creature_template SET MinLevelHealth=1, MaxLevelHealth=1 WHERE Entry=17265;
 -- 17272, Flaming Aspect, Level 13, Health: 273 (was HealthMultiplier: 1, MinLevelHealth: 149, MaxLevelHealth: 150)
 -- 17272, Flaming Aspect, Level 15, Health: 328
 UPDATE creature_template SET MinLevelHealth=273, MaxLevelHealth=328 WHERE Entry=17272;
@@ -7525,6 +7546,9 @@ UPDATE creature_template SET MinLevelHealth=276, MaxLevelHealth=276 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=2835, MaxLevelHealth=2835 WHERE Entry=17613;
 -- 17614, Huntress Kella Nightbow, Level 20, Health: 433 (was HealthMultiplier: 1, MinLevelHealth: 240, MaxLevelHealth: 240)
 UPDATE creature_template SET MinLevelHealth=433, MaxLevelHealth=433 WHERE Entry=17614;
+-- 17629, Feynna, Level 30, [0] MaxHealth: 737, [0] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 1400, MaxLevelHealth: 1400)
+-- [0] Object Guid: Full: 0x20566042401137400000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 17629 (Feynna) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=17629;
 -- 17630, Innkeeper Jovia, Level 30, [18] Health: 737, [18] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 790, MaxLevelHealth: 790)
 UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=17630;
 -- 17631, Ceera, Level 30, [6] Health: 737, [6] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 400, MaxLevelHealth: 400)
@@ -7986,6 +8010,9 @@ UPDATE creature_template SET MinLevelHealth=6542, MaxLevelHealth=6542 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=4422, MaxLevelHealth=4422 WHERE Entry=18301;
 -- 18302, Matron Drakia, Level 64, Health: 4572 (was HealthMultiplier: 1, MinLevelHealth: 4800, MaxLevelHealth: 4800)
 UPDATE creature_template SET MinLevelHealth=4572, MaxLevelHealth=4572 WHERE Entry=18302;
+-- 18303, Lyria Skystrider, Level 15, [9] MaxHealth: 328, [9] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 320, MaxLevelHealth: 320)
+-- [9] Object Guid: Full: 0x205660424011DFC00000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18303 (Lyria Skystrider) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=328, MaxLevelHealth=328 WHERE Entry=18303;
 -- 18306, Burning Blade Pyre (02), Level 70, [1] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=18306;
 -- 18307, Burning Blade Pyre (03), Level 70, Health: 4050 (was HealthMultiplier: 1, MinLevelHealth: 9250, MaxLevelHealth: 9250)
@@ -7996,6 +8023,9 @@ UPDATE creature_template SET MinLevelHealth=6850, MaxLevelHealth=6850 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=14676, MaxLevelHealth=14676 WHERE Entry=18333;
 -- 18335, Consortium Recruiter, Level 68, [0] Health: 6542, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5500, MaxLevelHealth: 5500)
 UPDATE creature_template SET MinLevelHealth=6542, MaxLevelHealth=6542 WHERE Entry=18335;
+-- 18337, Priest Kath'mar, Level 15, [0] MaxHealth: 285, [0] ClassId: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6000, MaxLevelHealth: 6000)
+-- [0] Object Guid: Full: 0x205660424011E840000012000038AFB8 Creature/0 R5528/S18 Map: 530 Entry: 18337 (Priest Kath'mar) Low: 3715000 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=285, MaxLevelHealth=285 WHERE Entry=18337;
 -- 18340, Steam Pump Overseer, Level 62, [0] Health: 5341, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
 -- 18340, Steam Pump Overseer, Level 63, [0] Health: 5527, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5340, MaxLevelHealth: 5340)
 UPDATE creature_template SET MinLevelHealth=5341, MaxLevelHealth=5527 WHERE Entry=18340;
@@ -8064,6 +8094,9 @@ UPDATE creature_template SET MinLevelHealth=605, MaxLevelHealth=605 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=5341, MaxLevelHealth=5527 WHERE Entry=18437;
 -- 18438, Naphthal'ar, Level 64, [1] Health: 8573, HpMulti: 1.5, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.5, Expansion: 1, MinLevelHealth: 8572, MaxLevelHealth: 8572)
 UPDATE creature_template SET MinLevelHealth=8573, MaxLevelHealth=8573 WHERE Entry=18438;
+-- 18439, Garokk, Level 61, [2] MaxHealth: 257900, [2] ClassId: 1 (was HealthMultiplier: 50, Expansion: 1, MinLevelHealth: 5400, MaxLevelHealth: 5400)
+-- [2] Object Guid: Full: 0x20566042401201C00000070000231A97 Creature/0 R5528/S7 Map: 530 Entry: 18439 Low: 2300567 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET MinLevelHealth=257900, MaxLevelHealth=257900 WHERE Entry=18439;
 -- 18444, Corki Event Controller, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18444;
 -- 18445, Corki, Level 60, Health: 24895 (was HealthMultiplier: 5, MinLevelHealth: 25000, MaxLevelHealth: 25000)
@@ -8241,6 +8274,15 @@ UPDATE creature_template SET MinLevelHealth=3728, MaxLevelHealth=3834 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=2073, MaxLevelHealth=2201 WHERE Entry=18664;
 -- 18667, Blackheart the Inciter, Level 72, [0] Health: 138375, [0] ClassId: 1 (was HealthMultiplier: 18.75, Expansion: 1, MinLevelHealth: 110750, MaxLevelHealth: 110750)
 UPDATE creature_template SET MinLevelHealth=138375, MaxLevelHealth=138375 WHERE Entry=18667;
+-- 18668, Vaeron Kormar, Level 1, [5] MaxHealth: 40, [5] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 760, MaxLevelHealth: 760)
+-- [5] Object Guid: Full: 0x2056604240123B000000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18668 (Vaeron Kormar) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18668;
+-- 18669, Terric Brightwind, Level 1, [11] MaxHealth: 40, [11] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
+-- [11] Object Guid: Full: 0x2056604240123B400000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18669 (Terric Brightwind) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18669;
+-- 18671, Priest Ennas, Level 1, [10] MaxHealth: 40, [10] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 6400, MaxLevelHealth: 6400)
+-- [10] Object Guid: Full: 0x2056604240123BC00000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18671 (Priest Ennas) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18671;
 -- 18672, Thomas Yance, Level 40, [0] Health: 1753, HpMulti: 1.15, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.15, Expansion: 0, MinLevelHealth: 10000, MaxLevelHealth: 10000)
 UPDATE creature_template SET MinLevelHealth=1753, MaxLevelHealth=1753 WHERE Entry=18672;
 -- 18675, Soolaveen, Level 70, [0] Health: 4890, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3200, MaxLevelHealth: 3200)
@@ -8267,6 +8309,12 @@ UPDATE creature_template SET MinLevelHealth=5914, MaxLevelHealth=5914 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=4422, MaxLevelHealth=4422 WHERE Entry=18719;
 -- 18723, Erozion, Level 70, [1] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=18723;
+-- 18724, Melaya Tassier, Level 1, [6] MaxHealth: 40, [6] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
+-- [6] Object Guid: Full: 0x20566042401249000000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18724 (Melaya Tassier) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18724;
+-- 18727, Rarthein, Level 55, [7] MaxHealth: 2745, [7] ClassId: 1 (was HealthMultiplier: 1.05, Expansion: 0, MinLevelHealth: 2000, MaxLevelHealth: 2000)
+-- [7] Object Guid: Full: 0x20566042401249C00000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18727 (Rarthein) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=2745, MaxLevelHealth=2745 WHERE Entry=18727;
 -- 18743, Elrodan, Level 30, [18] Health: 737, [18] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 7300, MaxLevelHealth: 7300)
 UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=18743;
 -- 18744, Aurosalia, Level 30, [20] Health: 737, [20] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 381, MaxLevelHealth: 381)
@@ -8301,6 +8349,9 @@ UPDATE creature_template SET MinLevelHealth=5922, MaxLevelHealth=6104 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=4120, MaxLevelHealth=4120 WHERE Entry=18759;
 -- 18760, Isla Starmane, Level 63, [1] Health: 5528, HpMulti: 1.25, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1.8, Expansion: 1, MinLevelHealth: 1800, MaxLevelHealth: 1800)
 UPDATE creature_template SET HealthMultiplier=1.25, MinLevelHealth=5528, MaxLevelHealth=5528 WHERE Entry=18760;
+-- 18761, Darise, Level 30, [3] MaxHealth: 811, [3] ClassId: 2 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 450, MaxLevelHealth: 450)
+-- [3] Object Guid: Full: 0x20566042401252400000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18761 (Darise) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=811, MaxLevelHealth=811 WHERE Entry=18761;
 -- 18762, Tinkerbell, Level 1, [11] Health: 42, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4100, MaxLevelHealth: 4100)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18762;
 -- 18763, Blood Elf Warlock, Level 50, [11] Health: 1551, [11] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4700, MaxLevelHealth: 4700)
@@ -8325,6 +8376,9 @@ UPDATE creature_template SET MinLevelHealth=3914, MaxLevelHealth=3914 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=3357, MaxLevelHealth=3357 WHERE Entry=18779;
 -- 18781, Faenel the Drunkard, Level 50, [9] Health: 1551, [9] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4550, MaxLevelHealth: 4550)
 UPDATE creature_template SET MinLevelHealth=1551, MaxLevelHealth=1551 WHERE Entry=18781;
+-- 18782, Silvermoon Ritual of Summoning Dummy, Level 1, [15] MaxHealth: 42, [15] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 25, MaxLevelHealth: 27)
+-- [15] Object Guid: Full: 0x2056604240125780000012000038AF99 Creature/0 R5528/S18 Map: 530 Entry: 18782 (Silvermoon Ritual of Summoning Dummy) Low: 3714969 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18782;
 -- 18785, Kuma, Level 65, [0] Health: 10572, HpMulti: 3, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 844, MaxLevelHealth: 976)
 UPDATE creature_template SET MinLevelHealth=10572, MaxLevelHealth=10572 WHERE Entry=18785;
 -- 18788, Munci, Level 65, [17] Health: 10572, HpMulti: 3, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 6100, MaxLevelHealth: 6100)
@@ -8339,6 +8393,9 @@ UPDATE creature_template SET MinLevelHealth=100, MaxLevelHealth=187 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18793;
 -- 18798, Skarloc's Mount, Level 65, [1] Health: 5914, [1] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18798;
+-- 18799, Silvermoon Citizen, Level 1, [3] MaxHealth: 40, [3] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
+-- [3] Object Guid: Full: 0x2056604240125BC00000120002231A97 Creature/0 R5528/S18 Map: 530 Entry: 18799 (Silvermoon Citizen) Low: 35854999 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18799;
 -- 18800, Worker, Level 65, [1] Health: 11828, [1] ClassId: 1 (was HealthMultiplier: 2, Expansion: 1, MinLevelHealth: 10000, MaxLevelHealth: 10000)
 UPDATE creature_template SET MinLevelHealth=11828, MaxLevelHealth=11828 WHERE Entry=18800;
 -- 18802, Alchemist Gribble, Level 60, [18] Health: 7326, HpMulti: 3, HealthScalingExpansion: 0, UnitClass: 2 (was HealthMultiplier: 3, Expansion: 0, MinLevelHealth: 5900, MaxLevelHealth: 5900)
@@ -8453,6 +8510,9 @@ UPDATE creature_template SET MinLevelHealth=198, MaxLevelHealth=198 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=59140, MaxLevelHealth=59140 WHERE Entry=18930;
 -- 18931, Amish Wildhammer, Level 65, [3] Health: 59140, [3] ClassId: 1 (was HealthMultiplier: 10, Expansion: 1, MinLevelHealth: 5400, MaxLevelHealth: 5400)
 UPDATE creature_template SET MinLevelHealth=59140, MaxLevelHealth=59140 WHERE Entry=18931;
+-- 18933, Isfar, Level 67, [0] MaxHealth: 43010, [0] ClassId: 2 (was HealthMultiplier: 8.5, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
+-- [0] Object Guid: Full: 0x2056604240127D4000001A0000231A97 Creature/0 R5528/S26 Map: 530 Entry: 18933 Low: 2300567 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET MinLevelHealth=43010, MaxLevelHealth=43010 WHERE Entry=18933;
 -- 18937, Amerun Leafshade, Level 65, [3] Health: 17742, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 6200, MaxLevelHealth: 6200)
 UPDATE creature_template SET MinLevelHealth=17742, MaxLevelHealth=17742 WHERE Entry=18937;
 -- 18938, Krexcil, Level 65, [4] Health: 17742, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
@@ -8484,6 +8544,9 @@ UPDATE creature_template SET MinLevelHealth=14193, MaxLevelHealth=14193 WHERE En
 UPDATE creature_template SET MinLevelHealth=186, MaxLevelHealth=186 WHERE Entry=18954;
 -- 18955, Camera Shaker - 30-90 seconds, Level 1, [2] Health: 42, [2] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18955;
+-- 18956, Lakka, Level 67, [0] MaxHealth: 6326, [0] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 8700, MaxLevelHealth: 8700)
+-- [0] Object Guid: Full: 0x2056604580128300000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18956 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET MinLevelHealth=6326, MaxLevelHealth=6326 WHERE Entry=18956;
 -- 18957, Innkeeper Grilka, Level 65, [11] Health: 6210, [11] ClassId: 1 (was HealthMultiplier: 1.05, Expansion: 1, MinLevelHealth: 5700, MaxLevelHealth: 5700)
 UPDATE creature_template SET MinLevelHealth=6210, MaxLevelHealth=6210 WHERE Entry=18957;
 -- 18959, Dod'ss, Level 65, [14] Health: 5914, [14] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1200, MaxLevelHealth: 16000)
@@ -8920,6 +8983,9 @@ UPDATE creature_template SET MinLevelHealth=34930, MaxLevelHealth=34930 WHERE En
 UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entry=19358;
 -- 19359, Legion Transporter: Beta (Alliance), Level 60, [0] Health: 3052, [0] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 6900, MaxLevelHealth: 6900)
 UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entry=19359;
+-- 19361, Naladu, Level 62, [0] MaxHealth: 3367, [0] ClassId: 2 (was HealthMultiplier: 1.3, Expansion: 0, MinLevelHealth: 4900, MaxLevelHealth: 4900)
+-- [0] Object Guid: Full: 0x205660424012E8400000050000231A97 Creature/0 R5528/S5 Map: 530 Entry: 19361 (Naladu) Low: 2300567 (dump_2.5.6.71321_morebufftest.pkt)
+UPDATE creature_template SET MinLevelHealth=3367, MaxLevelHealth=3367 WHERE Entry=19361;
 -- 19362, Kor'kron Defender, Level 70, [0] Health: 34930, [0] ClassId: 1 (was HealthMultiplier: 5, Expansion: 1, MinLevelHealth: 14000, MaxLevelHealth: 14000)
 UPDATE creature_template SET MinLevelHealth=34930, MaxLevelHealth=34930 WHERE Entry=19362;
 -- 19363, Sergeant Dalton, Level 60, [10] Health: 3052, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4100, MaxLevelHealth: 4100)
@@ -9535,6 +9601,9 @@ UPDATE creature_template SET MinLevelHealth=5347, MaxLevelHealth=5347 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=8540, MaxLevelHealth=8540 WHERE Entry=20194;
 -- 20197, Bogflare Needler, Level 62, [7] Health: 5341, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5400, MaxLevelHealth: 5400)
 UPDATE creature_template SET MinLevelHealth=5341, MaxLevelHealth=5341 WHERE Entry=20197;
+-- 20201, Sa'at, Level 73, [67] MaxHealth: 4399, [67] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 7800, MaxLevelHealth: 7800)
+-- [67] Object Guid: Full: 0x20566021A013BA400001FC00002CF94C Creature/0 R5528/S508 Map: 269 Entry: 20201 Low: 2947404 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET MinLevelHealth=4399, MaxLevelHealth=4399 WHERE Entry=20201;
 -- 20203, Nether Technician, Level 67, [0] Health: 8540, HpMulti: 1.35, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 1700, MaxLevelHealth: 1700)
 UPDATE creature_template SET MinLevelHealth=8540, MaxLevelHealth=8540 WHERE Entry=20203;
 -- 20204, Action Jaxon, Level 70, [8] Health: 6986, [8] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1073, MaxLevelHealth: 1073)
@@ -9832,6 +9901,9 @@ UPDATE creature_template SET MinLevelHealth=3367, MaxLevelHealth=3367 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=23656, MaxLevelHealth=23656 WHERE Entry=20682;
 -- 20722, Herald Bran'daan, Level 50, [12] Health: 2215, [12] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 701, MaxLevelHealth: 701)
 UPDATE creature_template SET MinLevelHealth=2215, MaxLevelHealth=2215 WHERE Entry=20722;
+-- 20724, Herald Amorlin, Level 50, [1] MaxHealth: 2215, [1] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 2700, MaxLevelHealth: 2700)
+-- [1] Object Guid: Full: 0x2056604240143D000000120000231A96 Creature/0 R5528/S18 Map: 530 Entry: 20724 (Herald Amorlin) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=2215, MaxLevelHealth=2215 WHERE Entry=20724;
 -- 20736, Blade's Edge - Legion - Invis Bunny, Level 1, [0] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=20736;
 -- 20755, Ethereum Energy Cell, Level 1, [0] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
@@ -10031,6 +10103,9 @@ UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=21
 UPDATE creature_template SET MinLevelHealth=6280, MaxLevelHealth=6280 WHERE Entry=21065;
 -- 21066, Rina Moonspring, Level 66, Health: 4892 (was HealthMultiplier: 1, MinLevelHealth: 5600, MaxLevelHealth: 5600)
 UPDATE creature_template SET MinLevelHealth=4892, MaxLevelHealth=4892 WHERE Entry=21066;
+-- 21071, Totem of Spirits, Level 70, [0] MaxHealth: 4050, [0] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 1073, MaxLevelHealth: 1073)
+-- [0] Object Guid: Full: 0x20643842401493C0002ADD00004CA6D3 Creature/0 R6414/S10973 Map: 530 Entry: 21071 Low: 5023443 (dump_2.5.5.68101_tk-pre-quest.pkt)
+UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=21071;
 -- 21073, Enraged Earthen Soul, Level 69, Health: 68 (was HealthMultiplier: 0.01, MinLevelHealth: 18000, MaxLevelHealth: 18000)
 UPDATE creature_template SET MaxLevelHealth=68 WHERE Entry=21073;
 -- 21074, Living Grove Defender Trigger, Level 65, [1] Health: 5914, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
@@ -11123,6 +11198,12 @@ UPDATE creature_template SET MinLevelHealth=4120, MaxLevelHealth=4120 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=6116, MaxLevelHealth=6116 WHERE Entry=22995;
 -- 23007, Paulsta'ats, Level 64, [1] Health: 13716, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 7200, MaxLevelHealth: 8115)
 UPDATE creature_template SET MinLevelHealth=13716, MaxLevelHealth=13716 WHERE Entry=23007;
+-- 23011, Morshelz Copperpinch, Level 30, [0] MaxHealth: 1003, [0] ClassId: 1 (was HealthMultiplier: 1.05, Expansion: 0, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [0] Object Guid: Full: 0x20566042401678C00000120000231A96 Creature/0 R5528/S18 Map: 530 Entry: 23011 (Morshelz Copperpinch) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=1003, MaxLevelHealth=1003 WHERE Entry=23011;
+-- 23012, Hotoppik Copperpinch, Level 30, [2] MaxHealth: 1003, [2] ClassId: 1 (was HealthMultiplier: 1.05, Expansion: 0, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [2] Object Guid: Full: 0x20566042401679000000120000231A96 Creature/0 R5528/S18 Map: 530 Entry: 23012 (Hotoppik Copperpinch) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=1003, MaxLevelHealth=1003 WHERE Entry=23012;
 -- 23016, Skyguard Handler, Level 70, [2] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23016;
 -- 23033, Invisible Stalker (Floating), Level 1, [1] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 25, MaxLevelHealth: 27)
@@ -11151,6 +11232,9 @@ UPDATE creature_template SET MinLevelHealth=13282, MaxLevelHealth=13282 WHERE En
 UPDATE creature_template SET MinLevelHealth=20958, MaxLevelHealth=20958 WHERE Entry=23079;
 -- 23082, Legion Flak Cannon, Level 70, [3] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 21543, MaxLevelHealth: 22140)
 UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=4163, MaxLevelHealth=4278 WHERE Entry=23082;
+-- 23086, Sewer Rat, Level 1, [12] MaxHealth: 8, [12] ClassId: 1 (was HealthMultiplier: 0.2, Expansion: 0, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [12] Object Guid: Full: 0x2064644680168B8000C48900012AC7CC Creature/0 R6425/S50313 Map: 564 Entry: 23086 Low: 19580876 (dump_2.5.6.69795_2026-bt-fullrun.pkt)
+UPDATE creature_template SET MinLevelHealth=8, MaxLevelHealth=8 WHERE Entry=23086;
 -- 23093, Sar'this, Level 70, [0] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 12117, MaxLevelHealth: 12117)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23093;
 -- 23102, Terokkar Trigger, Level 60, [0] Health: 4120, HpMulti: 1.35, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.35, Expansion: 0, MinLevelHealth: 881, MaxLevelHealth: 881)
@@ -11380,6 +11464,15 @@ UPDATE creature_template SET MinLevelHealth=1403, MaxLevelHealth=1469 WHERE Entr
 -- 23555, Risen Husk, Level 35, Health: 1403 (was HealthMultiplier: 1.15, MinLevelHealth: 1400, MaxLevelHealth: 1600)
 -- 23555, Risen Husk, Level 36, Health: 1469
 UPDATE creature_template SET MinLevelHealth=1403, MaxLevelHealth=1469 WHERE Entry=23555;
+-- 23559, Budd Nedreck, Level 70, [12] MaxHealth: 6986, [12] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 10000, MaxLevelHealth: 10000)
+-- [12] Object Guid: Full: 0x20566042401701C000001C0000231A98 Creature/0 R5528/S28 Map: 530 Entry: 23559 (Budd Nedreck) Low: 2300568 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23559;
+-- 23560, Provisioner Ameenah, Level 70, [21] MaxHealth: 6986, [21] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 9500, MaxLevelHealth: 9500)
+-- [21] Object Guid: Full: 0x205660424017020000001C0000231A98 Creature/0 R5528/S28 Map: 530 Entry: 23560 (Provisioner Ameenah) Low: 2300568 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23560;
+-- 23565, Turgore, Level 14, [11] MaxHealth: 300, [11] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 0, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [11] Object Guid: Full: 0x205660424017034000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23565 (Turgore) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=300, MaxLevelHealth=300 WHERE Entry=23565;
 -- 23566, Calia Hastings, Level 38, [2] Health: 1395, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 750, MaxLevelHealth: 800)
 UPDATE creature_template SET MinLevelHealth=1395, MaxLevelHealth=1395 WHERE Entry=23566;
 -- 23567, Inspector Tarem, Level 40, Health: 1524 (was HealthMultiplier: 1, MinLevelHealth: 1300, MaxLevelHealth: 1300)
@@ -11440,28 +11533,58 @@ UPDATE creature_template SET MinLevelHealth=71, MaxLevelHealth=71 WHERE Entry=23
 UPDATE creature_template SET MinLevelHealth=2218, MaxLevelHealth=2218 WHERE Entry=23713;
 -- 23714, Grimtotem Elder, Level 37, Health: 1257 (was HealthMultiplier: 1.15, MinLevelHealth: 1200, MaxLevelHealth: 1300)
 UPDATE creature_template SET MaxLevelHealth=1257 WHERE Entry=23714;
+-- 23718, Mack, Level 70, [13] MaxHealth: 6986, [13] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 12000, MaxLevelHealth: 12000)
+-- [13] Object Guid: Full: 0x205660424017298000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23718 (Mack) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23718;
 -- 23719, Investigator Asric, Level 70, [7] Health: 20958, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 6073, MaxLevelHealth: 6073)
 UPDATE creature_template SET MinLevelHealth=20958, MaxLevelHealth=20958 WHERE Entry=23719;
 -- 23720, Theramore Prisoner, Level 35, Health: 1220 (was HealthMultiplier: 1, MinLevelHealth: 1900, MaxLevelHealth: 1900)
 UPDATE creature_template SET MinLevelHealth=1220, MaxLevelHealth=1220 WHERE Entry=23720;
 -- 23723, Sergeant Lukas, Level 35, [1] Health: 1342, [1] ClassId: 1 (was HealthMultiplier: 1.1, Expansion: 0, MinLevelHealth: 1300, MaxLevelHealth: 1300)
 UPDATE creature_template SET MinLevelHealth=1279, MaxLevelHealth=1279 WHERE Entry=23723;
+-- 23724, Samir, Level 70, [13] MaxHealth: 6986, [13] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 11000, MaxLevelHealth: 11000)
+-- [13] Object Guid: Full: 0x2056604240172B0000001C0000231A96 Creature/0 R5528/S28 Map: 530 Entry: 23724 (Samir) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23724;
 -- 23727, Invis Raptor Credit, Level 1, Health: 40 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=23727;
+-- 23745, Garg, Level 70, [22] MaxHealth: 6986, [22] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 7300, MaxLevelHealth: 7300)
+-- [22] Object Guid: Full: 0x205660424017304000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23745 (Garg) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23745;
 -- 23746, Zul'Aman Exterior InvisMan, Level 60, Health: 4979 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=4979, MaxLevelHealth=4979 WHERE Entry=23746;
+-- 23747, Packhorse, Level 14, [9] MaxHealth: 300, [9] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [9] Object Guid: Full: 0x20566042401730C000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23747 (Packhorse) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=273, MaxLevelHealth=484 WHERE Entry=23747;
+-- 23748, Kurzel, Level 70, [10] MaxHealth: 6986, [10] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 8200, MaxLevelHealth: 8200)
+-- [10] Object Guid: Full: 0x205660424017310000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23748 (Kurzel) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23748;
 -- 23751, North Tent, Level 1, Health: 41 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=41, MaxLevelHealth=41 WHERE Entry=23751;
 -- 23752, Northeast Tent, Level 1, Health: 41 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=41, MaxLevelHealth=41 WHERE Entry=23752;
 -- 23753, East Tent, Level 1, Health: 41 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=41, MaxLevelHealth=41 WHERE Entry=23753;
+-- 23761, Prigmon, Level 70, [7] MaxHealth: 6986, [7] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 13000, MaxLevelHealth: 13000)
+-- [7] Object Guid: Full: 0x205660424017344000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23761 (Prigmon) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23761;
+-- 23762, Brend, Level 70, [15] MaxHealth: 6986, [15] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 3700, MaxLevelHealth: 3700)
+-- [15] Object Guid: Full: 0x205660424017348000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23762 (Brend) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23762;
+-- 23764, Marge, Level 70, [1] MaxHealth: 6986, [1] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 9300, MaxLevelHealth: 9300)
+-- [1] Object Guid: Full: 0x205660424017350000001C0000231A96 Creature/0 R5528/S28 Map: 530 Entry: 23764 (Marge) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23764;
+-- 23766, Morgom, Level 70, [11] MaxHealth: 6986, [11] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 5500, MaxLevelHealth: 5500)
+-- [11] Object Guid: Full: 0x205660424017358000001C0000231A98 Creature/0 R5528/S28 Map: 530 Entry: 23766 (Morgom) Low: 2300568 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23766;
 -- 23835, Sergeant Amelyn, Level 56, [14] Health: 5398, HpMulti: 2, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 2, Expansion: 0, MinLevelHealth: 4600, MaxLevelHealth: 4900)
 UPDATE creature_template SET MinLevelHealth=5066, MaxLevelHealth=5066 WHERE Entry=23835;
 -- 23841, Razorspine, Level 36, Health: 1050 (was HealthMultiplier: 1, MinLevelHealth: 1000, MaxLevelHealth: 1000)
 UPDATE creature_template SET MinLevelHealth=1050, MaxLevelHealth=1050 WHERE Entry=23841;
 -- 23843, Mordant Grimsby, Level 42, Health: 1321 (was HealthMultiplier: 1, MinLevelHealth: 1000, MaxLevelHealth: 1100)
 UPDATE creature_template SET MinLevelHealth=1321, MaxLevelHealth=1321 WHERE Entry=23843;
+-- 23858, Donna Brascoe, Level 70, [14] MaxHealth: 6986, [14] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 6700, MaxLevelHealth: 6700)
+-- [14] Object Guid: Full: 0x2056604240174C8000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 23858 (Donna Brascoe) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23858;
 -- 23868, Invis Zelfrax Target, Level 1, Health: 40 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=23868;
 -- 23869, Invis Zelfrax Origin, Level 1, Health: 40 (was HealthMultiplier: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
@@ -11558,6 +11681,9 @@ UPDATE creature_template SET MinLevelHealth=2578, MaxLevelHealth=2673 WHERE Entr
 -- 24819, Anvilrage Enforcer, Level 49, Health: 2673 (was HealthMultiplier: 1.25, MinLevelHealth: 2510, MaxLevelHealth: 2608)
 -- 24819, Anvilrage Enforcer, Level 50, Health: 2769
 UPDATE creature_template SET MinLevelHealth=2673, MaxLevelHealth=2769 WHERE Entry=24819;
+-- 24851, Kiz Coilspanner, Level 65, [5] MaxHealth: 3524, [5] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [5] Object Guid: Full: 0x20566042401844C000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 24851 (Kiz Coilspanner) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET MinLevelHealth=3524, MaxLevelHealth=3524 WHERE Entry=24851;
 -- 24866, Lakoor, Level 70, [1] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8100, MaxLevelHealth: 18100)
 UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=24866;
 -- 24868, Niobe Whizzlespark, Level 70, [15] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3800, MaxLevelHealth: 3800)
@@ -11656,6 +11782,9 @@ UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=25141;
 -- 25143, Shattered Sun Veteran, Level 70, [14] Health: 6986, [14] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 7100, MaxLevelHealth: 7100)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=25143;
+-- 25145, Budd's Bodyguard, Level 70, [1] MaxHealth: 41916, [1] ClassId: 1 (was HealthMultiplier: 4.2, Expansion: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
+-- [1] Object Guid: Full: 0x2056604240188E4000001C0000231A96 Creature/0 R5528/S28 Map: 530 Entry: 25145 (Budd's Bodyguard) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET HealthMultiplier=6, MinLevelHealth=41916, MaxLevelHealth=41916 WHERE Entry=25145;
 -- 25148, Bergrisst, Level 70, [14] Health: 2835, [14] ClassId: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1, MaxLevelHealth: 1)
 UPDATE creature_template SET MinLevelHealth=2835, MaxLevelHealth=2835 WHERE Entry=25148;
 -- 25149, Chief Thunder-Skins, Level 70, [12] Health: 3240, [12] ClassId: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1, MaxLevelHealth: 1)

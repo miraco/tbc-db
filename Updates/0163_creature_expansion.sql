@@ -625,6 +625,9 @@ UPDATE creature_template SET Expansion=0 WHERE Entry=23537;
 UPDATE creature_template SET Expansion=0 WHERE Entry=23585;
 -- 24366, Nizzle, HealthScalingExpansion: 0 (was Expansion: 1)
 UPDATE creature_template SET Expansion=0 WHERE Entry=24366;
+-- 24851, Kiz Coilspanner, Level 65, [5] MaxHealth: 3524, [5] ClassId: 1 (was Expansion: 1)
+-- [5] Object Guid: Full: 0x20566042401844C000001C0000231A99 Creature/0 R5528/S28 Map: 530 Entry: 24851 (Kiz Coilspanner) Low: 2300569 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET Expansion=0 WHERE Entry=24851;
 -- 24905, Leassian, HealthScalingExpansion: 0 (was Expansion: 1)
 UPDATE creature_template SET Expansion=0 WHERE Entry=24905;
 -- 24923, Shattered Sun Channeler, HealthScalingExpansion: 1 (was Expansion: 0)

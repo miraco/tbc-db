@@ -1895,6 +1895,9 @@ UPDATE creature_template SET ArmorMultiplier=1, Armor=442 WHERE Entry=17610;
 UPDATE creature_template SET ArmorMultiplier=1, Armor=642 WHERE Entry=17673;
 -- 17683, Zarakh, Armor: 817 (was ArmorMultiplier: 1.50061, Armor: 1226)
 UPDATE creature_template SET ArmorMultiplier=1, Armor=817 WHERE Entry=17683;
+-- 17840, Durnholde Tracking Hound, Level 65, [1] [0] Resistances: 5291 (was ArmorMultiplier: 1.5, Armor: 7937)
+-- [1] Object Guid: Full: 0x2056604600116C000001FA00012CF64B Creature/0 R5528/S506 Map: 560 Entry: 17840 Low: 19723851 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET ArmorMultiplier=1, Armor=5291 WHERE Entry=17840;
 -- 17981, Voidspawn, Level 66, Resistances: Armor 4515 (was ArmorMultiplier: 0.973422, Armor: 4395)
 UPDATE creature_template SET ArmorMultiplier=1, Armor=4515 WHERE Entry=17981;
 -- 18064, Warmaul Shaman, Level 65, Resistances: Armor 4275 (was ArmorMultiplier: 0.963898, Armor: 4352)
@@ -2089,6 +2092,9 @@ UPDATE creature_template SET ArmorMultiplier=1, Armor=6792 WHERE Entry=20458;
 UPDATE creature_template SET ArmorMultiplier=1, Armor=6792 WHERE Entry=20459;
 -- 20502, Eclipsion Dragonhawk, Level 68, [0] [0] Resistances: 6192 (was ArmorMultiplier: 0.975775, Armor: 6042)
 UPDATE creature_template SET ArmorMultiplier=1, Armor=6192 WHERE Entry=20502;
+-- 20528, Durnholde Tracking Hound (1), Level 69, [0] [0] Resistances: 6492 (was ArmorMultiplier: 1.5, Armor: 9738)
+-- [0] Object Guid: Full: 0x2056604600116C000001FB0001ACF798 Creature/0 R5528/S507 Map: 560 Entry: 17840 Low: 28112792 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET ArmorMultiplier=1, Armor=6492 WHERE Entry=20528;
 -- 20611, Shimmerwing Moth, Level 69, [0] [0] Resistances: 6492 (was ArmorMultiplier: 0.976741, Armor: 6341)
 UPDATE creature_template SET ArmorMultiplier=1, Armor=6492 WHERE Entry=20611;
 -- 20634, Scythetooth Raptor, Level 68, [0] [0] Resistances: 6192 (was ArmorMultiplier: 0.973814, Armor: 6322)

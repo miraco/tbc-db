@@ -32,8 +32,20 @@ UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=15652;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15938;
 -- 15939, Ranger Degolien, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15939;
+-- 15940, Ranger Selron, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [0] Object Guid: Full: 0x20566042400F91000000100000231A97 Creature/0 R5528/S16 Map: 530 Entry: 15940 (Ranger Selron) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15940;
+-- 15941, Apprentice Ralen, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [0] Object Guid: Full: 0x20566042400F91400000100000231A97 Creature/0 R5528/S16 Map: 530 Entry: 15941 (Apprentice Ralen) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15941;
 -- 15942, Ranger Sareyn, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15942;
+-- 15945, Apprentice Meledor, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [0] Object Guid: Full: 0x20566042400F92400000100000231A97 Creature/0 R5528/S16 Map: 530 Entry: 15945 (Apprentice Meledor) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15945;
+-- 15946, Apprentice Veya, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [0] Object Guid: Full: 0x20566042400F92800000100000231A97 Creature/0 R5528/S16 Map: 530 Entry: 15946 (Apprentice Veya) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15946;
 -- 15970, Instructor Antheol, [3] [2] AttackRoundBaseTime: 1500, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15970;
 -- 15971, Silvermoon Apprentice, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -84,6 +96,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16276;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16278;
 -- 16279, Tannaria, [5] [2] AttackRoundBaseTime: 1500, [5] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16279;
+-- 16333, Sentinel Infiltrator, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x20566042400FF34000001C0000231A96 Creature/0 R5528/S28 Map: 530 Entry: 16333 (Sentinel Infiltrator) Low: 2300566 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=16333;
 -- 16347, Starving Ghostclaw, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16347;
 -- 16348, Ghostclaw Lynx, [11] [2] AttackRoundBaseTime: 1500, [11] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -92,6 +107,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16348;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16349;
 -- 16397, Ardeyn Riverwind, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16397;
+-- 16465, Raw Meat Rack Trigger, [6] [2] AttackRoundBaseTime: 2000, [6] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [6] Object Guid: Full: 0x205660424010144000001C0000231A97 Creature/0 R5528/S28 Map: 530 Entry: 16465 (Raw Meat Rack Trigger) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=16465;
 -- 16489, Chaotic Sentience, [1] [2] AttackRoundBaseTime: 1200, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=16489;
 -- 16491, Mana Feeder, [6] [2] AttackRoundBaseTime: 1000, [6] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -110,6 +128,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=16595;
 UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=16596;
 -- 16610, Kredis, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16610;
+-- 16611, Zalle, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [1] Object Guid: Full: 0x20566042401038C00000120000231A98 Creature/0 R5528/S18 Map: 530 Entry: 16611 (Zalle) Low: 2300568 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16611;
 -- 16612, Velanni, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16612;
 -- 16613, Parnis, [3] [2] AttackRoundBaseTime: 1500, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -294,6 +315,15 @@ UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=17546;
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17624;
 -- 17626, Laughing Skull Legionnaire, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was RangedBaseAttackTime: 1534)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17626;
+-- 17627, Jenath, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [1] Object Guid: Full: 0x20566042401136C00000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 17627 (Jenath) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17627;
+-- 17628, Vynna, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [1] Object Guid: Full: 0x20566042401137000000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 17628 (Vynna) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17628;
+-- 17629, Feynna, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [0] Object Guid: Full: 0x20566042401137400000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 17629 (Feynna) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17629;
 -- 17630, Innkeeper Jovia, [18] [2] AttackRoundBaseTime: 1500, [18] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17630;
 -- 17631, Ceera, [6] [2] AttackRoundBaseTime: 1500, [6] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -318,6 +348,12 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17773;
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17814;
 -- 17815, Lordaeron Sentry, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17815;
+-- 17816, Bogstrok, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1551)
+-- [1] Object Guid: Full: 0x2056604460116600000268000038E560 Creature/0 R5528/S616 Map: 547 Entry: 17816 Low: 3728736 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17816;
+-- 17817, Greater Bogstrok, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1551)
+-- [0] Object Guid: Full: 0x2056604460116640000268000038E560 Creature/0 R5528/S616 Map: 547 Entry: 17817 Low: 3728736 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17817;
 -- 17819, Durnholde Sentry, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17819;
 -- 17820, Durnholde Rifleman, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
@@ -340,8 +376,50 @@ UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17876;
 -- 17877, Fhwoor, [2] [2] AttackRoundBaseTime: 3000, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=17877;
+-- 17893, Naturalist Bite, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was RangedBaseAttackTime: 1584)
+-- [2] Object Guid: Full: 0x2056604460117940000268000038E55F Creature/0 R5528/S616 Map: 547 Entry: 17893 Low: 3728735 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17893;
 -- 17925, Gshaff, [18] [2] AttackRoundBaseTime: 1000, [18] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=17925;
+-- 17938, Coilfang Observer, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1551)
+-- [0] Object Guid: Full: 0x20566044601184800002680002B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17938 Low: 45671775 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17938;
+-- 17940, Coilfang Technician, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1568)
+-- [0] Object Guid: Full: 0x20566044601185000002680003B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17940 Low: 62448991 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17940;
+-- 17941, Mennu the Betrayer, [0] [2] AttackRoundBaseTime: 1200, [0] ModHaste: 1 (was RangedBaseAttackTime: 1584)
+-- [0] Object Guid: Full: 0x2056604460118540000268000038E55F Creature/0 R5528/S616 Map: 547 Entry: 17941 Low: 3728735 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=17941;
+-- 17942, Quagmirran, [1] [2] AttackRoundBaseTime: 3000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1584)
+-- [1] Object Guid: Full: 0x2056604460118580000268000038E55F Creature/0 R5528/S616 Map: 547 Entry: 17942 Low: 3728735 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=17942;
+-- 17952, Darkwater Crocolisk, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1650)
+-- [0] Object Guid: Full: 0x20566021A01188000001FC00082CF94C Creature/0 R5528/S508 Map: 269 Entry: 17952 Low: 137165132 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17952;
+-- 17957, Coilfang Champion, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1568)
+-- [0] Object Guid: Full: 0x20566044601189400002680004B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17957 Low: 79226207 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17957;
+-- 17958, Coilfang Defender, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1568)
+-- [0] Object Guid: Full: 0x2056604460118980000268000338E55F Creature/0 R5528/S616 Map: 547 Entry: 17958 Low: 54060383 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17958;
+-- 17959, Coilfang Slavehandler, [6] [2] AttackRoundBaseTime: 2000, [6] ModHaste: 1 (was RangedBaseAttackTime: 1567)
+-- [6] Object Guid: Full: 0x20566044601189C0000268000038E560 Creature/0 R5528/S616 Map: 547 Entry: 17959 Low: 3728736 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17959;
+-- 17960, Coilfang Soothsayer, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1551)
+-- [1] Object Guid: Full: 0x2056604460118A00000268000138E55F Creature/0 R5528/S616 Map: 547 Entry: 17960 Low: 20505951 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17960;
+-- 17961, Coilfang Enchantress, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was RangedBaseAttackTime: 1551)
+-- [2] Object Guid: Full: 0x2056604460118A400002680001B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17961 Low: 28894559 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17961;
+-- 17962, Coilfang Collaborator, [5] [2] AttackRoundBaseTime: 1200, [5] ModHaste: 1 (was RangedBaseAttackTime: 1551)
+-- [5] Object Guid: Full: 0x2056604460118A800002680001B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17962 Low: 28894559 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=17962;
+-- 17963, Wastewalker Slave, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1567)
+-- [1] Object Guid: Full: 0x2056604460118AC00002680000B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17963 Low: 12117343 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17963;
+-- 17964, Wastewalker Worker, [1] [2] AttackRoundBaseTime: 1200, [1] ModHaste: 1 (was RangedBaseAttackTime: 1567)
+-- [1] Object Guid: Full: 0x2056604460118B000002680005B8E55F Creature/0 R5528/S616 Map: 547 Entry: 17964 Low: 96003423 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=17964;
 -- 17975, High Botanist Freywinn, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17975;
 -- 17976, Commander Sarannis, [0] [2] AttackRoundBaseTime: 1400, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
@@ -352,6 +430,9 @@ UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17977;
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17978;
 -- 17980, Laj, [10] [2] AttackRoundBaseTime: 2000, [10] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17980;
+-- 17991, Rokmar the Crackler, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1584)
+-- [0] Object Guid: Full: 0x20566044601191C0000268000038E55F Creature/0 R5528/S616 Map: 547 Entry: 17991 Low: 3728735 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17991;
 -- 17994, Bloodwarder Falconer, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17994;
 -- 18048, Bleeding Hollow Archer (1), [5] [2] AttackRoundBaseTime: 1200, [5] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -398,6 +479,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=18155;
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18170;
 -- 18171, Infinite Defiler, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18171;
+-- 18206, Wastewalker Captive, [0] [2] AttackRoundBaseTime: 1200, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x205660446011C7800002680003B8E55F Creature/0 R5528/S616 Map: 547 Entry: 18206 Low: 62448991 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=18206;
 -- 18240, Sunspring Villager, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18240;
 -- 18257, Gutripper, [2] [2] AttackRoundBaseTime: 1400, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -420,6 +504,36 @@ UPDATE creature_template SET RangedBaseAttackTime=1400 WHERE Entry=18314;
 UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=18315;
 -- 18317, Ethereal Priest, [3] [2] AttackRoundBaseTime: 1800, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=18317;
+-- 18318, Sethekk Initiate, [4] [2] AttackRoundBaseTime: 2000, [4] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [4] Object Guid: Full: 0x205660458011E3800002660003B8E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18318 Low: 62448373 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18318;
+-- 18319, Time-Lost Scryer, [1] [2] AttackRoundBaseTime: 1600, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [1] Object Guid: Full: 0x205660458011E3C0000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18319 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=18319;
+-- 18320, Time-Lost Shadowmage, [0] [2] AttackRoundBaseTime: 1800, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x205660458011E400000266000138E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18320 Low: 20505333 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=18320;
+-- 18321, Sethekk Talon Lord, [2] [2] AttackRoundBaseTime: 1800, [2] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [2] Object Guid: Full: 0x205660458011E440000266000238E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18321 Low: 37282549 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=18321;
+-- 18322, Sethekk Ravenguard, [2] [2] AttackRoundBaseTime: 1600, [2] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [2] Object Guid: Full: 0x205660458011E480000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18322 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=18322;
+-- 18323, Sethekk Guard, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [1] Object Guid: Full: 0x205660458011E4C0000266000138E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18323 Low: 20505333 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18323;
+-- 18325, Sethekk Prophet, [0] [2] AttackRoundBaseTime: 1800, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x205660458011E540000266000738E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18325 Low: 121168629 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=18325;
+-- 18326, Sethekk Shaman, [2] [2] AttackRoundBaseTime: 1600, [2] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [2] Object Guid: Full: 0x205660458011E5800002660000B8E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18326 Low: 12116725 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=18326;
+-- 18327, Time-Lost Controller, [2] [2] AttackRoundBaseTime: 1800, [2] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [2] Object Guid: Full: 0x205660458011E5C00002660000B8E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18327 Low: 12116725 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=18327;
+-- 18328, Sethekk Oracle, [0] [2] AttackRoundBaseTime: 1800, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x205660458011E6000002660000B8E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18328 Low: 12116725 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=18328;
 -- 18341, Pandemonius, [1] [2] AttackRoundBaseTime: 1200, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=18341;
 -- 18343, Tavarok, [1] [2] AttackRoundBaseTime: 1200, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -470,6 +584,9 @@ UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=18453;
 UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=18454;
 -- 18455, Shalassi Oracle, [1] [2] AttackRoundBaseTime: 3000, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=18455;
+-- 18473, Talon King Ikiss, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x2056604580120A40000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18473 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18473;
 -- 18493, Auchenai Soulpriest, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1617)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18493;
 -- 18495, Auchenai Vindicator, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was RangedBaseAttackTime: 1617)
@@ -560,6 +677,9 @@ UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=18725;
 -- 18726, Flying Raging Soul, [5] [2] AttackRoundBaseTime: 2000, [5] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18726;
+-- 18727, Rarthein, [7] [2] AttackRoundBaseTime: 1500, [7] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [7] Object Guid: Full: 0x20566042401249C00000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18727 (Rarthein) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18727;
 -- 18731, Ambassador Hellmaw, [2] [2] AttackRoundBaseTime: 3000, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=18731;
 -- 18749, Dalinna, [13] [2] AttackRoundBaseTime: 1500, [13] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -568,6 +688,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18749;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18751;
 -- 18753, Felannia, [9] [2] AttackRoundBaseTime: 1500, [9] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18753;
+-- 18761, Darise, [3] [2] AttackRoundBaseTime: 1500, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [3] Object Guid: Full: 0x20566042401252400000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18761 (Darise) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18761;
 -- 18764, Durnholde Armorer, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18764;
 -- 18765, Durnholde Cook, [4] [2] AttackRoundBaseTime: 2000, [4] ModHaste: 1 (was RangedBaseAttackTime: 1900)
@@ -588,6 +711,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=18848;
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=18887;
 -- 18894, Felguard Brute, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1534)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18894;
+-- 18897, "King" Dond, [5] [2] AttackRoundBaseTime: 1500, [5] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [5] Object Guid: Full: 0x20566042401274400000070000231A96 Creature/0 R5528/S7 Map: 530 Entry: 18897 Low: 2300566 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18897;
 -- 18905, Innkeeper Bazil Olof'tazun, [10] [2] AttackRoundBaseTime: 1500, [10] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18905;
 -- 18906, Caregiver Ophera Windfury, [2] [2] AttackRoundBaseTime: 1000, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -596,10 +722,22 @@ UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=18906;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18926;
 -- 18929, Kyrenna, [8] [2] AttackRoundBaseTime: 1500, [8] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18929;
+-- 18933, Isfar, [0] [2] AttackRoundBaseTime: 1200, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [0] Object Guid: Full: 0x2056604240127D4000001A0000231A97 Creature/0 R5528/S26 Map: 530 Entry: 18933 Low: 2300567 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=18933;
 -- 18934, Durnholde Mage, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18934;
 -- 18951, Erilia, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=18951;
+-- 18956, Lakka, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x2056604580128300000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18956 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=18956;
+-- 18982, Sable Jaguar, [0] [2] AttackRoundBaseTime: 1000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x20566021A01289800001FC0000ACF94F Creature/0 R5528/S508 Map: 269 Entry: 18982 Low: 11336015 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=18982;
+-- 18983, Blackfang Tarantula, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1650)
+-- [0] Object Guid: Full: 0x20566021A01289C00001FC0001ACF94C Creature/0 R5528/S508 Map: 269 Entry: 18983 Low: 28113228 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=18983;
 -- 18984, Trag, [12] [2] AttackRoundBaseTime: 1000, [12] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=18984;
 -- 19016, Hellfire Familiar, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1534)
@@ -646,6 +784,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=19252;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=19331;
 -- 19405, Steam Tonk, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=19405;
+-- 19429, Avian Darkhawk, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x205660458012F940000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 19429 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=19429;
 -- 19433, CoT Hillsbrad Despawn Trigger Unit, [3] [0] AttackRoundBaseTime: 2000, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=19433;
 -- 19440, Eye of Grillok, [3] [2] AttackRoundBaseTime: 10000, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -704,6 +845,9 @@ UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=19865;
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=19913;
 -- 19921, Viper, [6] [0] AttackRoundBaseTime: 3000, [6] [2] AttackRoundBaseTime: 3000, [6] ModHaste: 1 (was MeleeBaseAttackTime: 2500, RangedBaseAttackTime: 2000)
 UPDATE creature_template SET MeleeBaseAttackTime=3000, RangedBaseAttackTime=3000 WHERE Entry=19921;
+-- 20025, Sable Jaguar Specimen, [2] [2] AttackRoundBaseTime: 1000, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
+-- [2] Object Guid: Full: 0x2056600020138E400000320001231A9A Creature/0 R5528/S50 Map: 1 Entry: 20025 Low: 19077786 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=20025;
 -- 20028, Doba, [9] [2] AttackRoundBaseTime: 1000, [9] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=20028;
 -- 20031, Bloodwarder Legionnaire, [5] [2] AttackRoundBaseTime: 1600, [5] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -732,6 +876,9 @@ UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=20267;
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20287;
 -- 20330, Bloodmaul Battle Worg, [1] [2] AttackRoundBaseTime: 1700, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1700 WHERE Entry=20330;
+-- 20363, Caretaker Smithers, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x205660460013E2C00001FB00002CF799 Creature/0 R5528/S507 Map: 560 Entry: 20363 Low: 2946969 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20363;
 -- 20372, Jonathan Revah, [4] [0] AttackRoundBaseTime: 2000, [4] [2] AttackRoundBaseTime: 2000, [4] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20372;
 -- 20376, Jerry Carter, [3] [0] AttackRoundBaseTime: 2000, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -806,6 +953,15 @@ UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21119;
 -- 21120, Doomsaw Target, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21120;
+-- 21126, Coilfang Scale-Healer, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was RangedBaseAttackTime: 1567)
+-- [3] Object Guid: Full: 0x205660446014A1800002680001B8E55F Creature/0 R5528/S616 Map: 547 Entry: 21126 Low: 28894559 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=21126;
+-- 21127, Coilfang Tempest, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1568)
+-- [1] Object Guid: Full: 0x205660446014A1C0000268000038E55F Creature/0 R5528/S616 Map: 547 Entry: 21127 Low: 3728735 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=21127;
+-- 21128, Coilfang Ray, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1584)
+-- [1] Object Guid: Full: 0x205660446014A2000002680001B8E55F Creature/0 R5528/S616 Map: 547 Entry: 21128 Low: 28894559 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=21128;
 -- 21129, Scorned Spirit of Earth, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21129;
 -- 21130, Scorned Spirit of Fire, [3] [0] AttackRoundBaseTime: 2000, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -886,8 +1042,14 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=21837;
 UPDATE creature_template SET RangedBaseAttackTime=2500 WHERE Entry=21863;
 -- 21875, Shadow of Leotheras, [11] [0] AttackRoundBaseTime: 1800, [11] [2] AttackRoundBaseTime: 1800, [11] ModHaste: 1 (was MeleeBaseAttackTime: 2000, RangedBaseAttackTime: 2000)
 UPDATE creature_template SET MeleeBaseAttackTime=1800, RangedBaseAttackTime=1800 WHERE Entry=21875;
+-- 21891, Avian Ripper, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x20566045801560C0000266000138E2F5 Creature/0 R5528/S614 Map: 556 Entry: 21891 Low: 20505333 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=21891;
 -- 21894, Xeleth, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21894;
+-- 21904, Avian Warhawk, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1900)
+-- [0] Object Guid: Full: 0x20566045801564000002660001B8E2F5 Creature/0 R5528/S614 Map: 556 Entry: 21904 Low: 28893941 (dump_2.5.6.71321_sethekk-sp.pkt)
+UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=21904;
 -- 21925, Avatar of Sathal, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21925;
 -- 21981, Overseer Nuaar, [0] [2] AttackRoundBaseTime: 1700, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
