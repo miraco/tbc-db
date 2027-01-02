@@ -1,7 +1,7 @@
 -- Creature base melee and ranged attack power per class and level
 -- Values based on TBC sniffs of mind controlled or enslaved creatures (base value without modifiers)
 -- Comment above each row: entry, name (file) of one creature with these values
--- Not updated, no creature sniffed: Warrior 73-75, Paladin 1, 2, 73-75, Mage 1-3, 6, 49, 68, 69, 72-75
+-- Not updated, no creature sniffed: Warrior 73-75, Paladin 2, 73-75, Mage 1-3, 6, 49, 68, 69, 72-75
 
 -- Warrior
 -- 6, Kobold Vermin (extracted/TBCEnslaveMindControl/Stats.txt)
@@ -150,6 +150,8 @@ UPDATE `creature_template_classlevelstats` SET `BaseMeleeAttackPower` = 308, `Ba
 UPDATE `creature_template_classlevelstats` SET `BaseMeleeAttackPower` = 314, `BaseRangedAttackPower` = 122 WHERE `Class` = 1 AND `Level` = 72;
 
 -- Paladin
+-- 15274, Mana Wyrm (dump_2.5.6.71321_2026-12-23_18-42-17BeastLoreGhostlandsEversong.pkt), calculated from the damage 1.45 - 1.4995
+UPDATE `creature_template_classlevelstats` SET `BaseMeleeAttackPower` = 22 WHERE `Class` = 2 AND `Level` = 1;
 -- 3101, Vile Familiar (extracted/TBCEnslaveMindControl/Stats.txt)
 UPDATE `creature_template_classlevelstats` SET `BaseMeleeAttackPower` = 26, `BaseRangedAttackPower` = 11 WHERE `Class` = 2 AND `Level` = 3;
 -- 3101, Vile Familiar (extracted/TBCEnslaveMindControl/Stats.txt)

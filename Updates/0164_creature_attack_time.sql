@@ -2,6 +2,10 @@
 -- [0] AttackRoundBaseTime is MeleeBaseAttackTime, [2] AttackRoundBaseTime is RangedBaseAttackTime
 -- Only sightings without haste or slow: ModHaste is 1 and no aura that changes the attack time directly (SPELL_AURA_MOD_ATTACKSPEED)
 
+-- 329, Earth Elemental, [0] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1490)
+UPDATE creature_template SET MeleeBaseAttackTime=2000 WHERE Entry=329;
+-- 12865, Ambassador Malcin, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 2800, RangedBaseAttackTime: 2800)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=12865;
 -- 15399, Lieutenant Dawnrunner, [3] [2] AttackRoundBaseTime: 1500, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=15399;
 -- 15400, Arathel Sunforge, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -202,6 +206,8 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16860;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16923;
 -- 16924, Sergeant Kan'ren, [10] [2] AttackRoundBaseTime: 1500, [10] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=16924;
+-- 16947, Gan'arg Servant, [0] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 2400)
+UPDATE creature_template SET MeleeBaseAttackTime=2000 WHERE Entry=16947;
 -- 17005, Duelist Larenis, [19] [2] AttackRoundBaseTime: 1500, [19] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17005;
 -- 17060, Hellfire Combat Dummy Small, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
@@ -280,6 +286,8 @@ UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=17491;
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=17503;
 -- 17517, Hellfire Sentry, [14] [2] AttackRoundBaseTime: 1200, [14] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=17517;
+-- 17524, Nazzivus Summoner, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=17524;
 -- 17546, Roar, [6] [2] AttackRoundBaseTime: 1200, [6] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=17546;
 -- 17624, Laughing Skull Warden, [4] [2] AttackRoundBaseTime: 2000, [4] ModHaste: 1 (was RangedBaseAttackTime: 1551)
@@ -300,6 +308,10 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17655;
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17662;
 -- 17711, Doomwalker, [0] [2] AttackRoundBaseTime: 3000, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=17711;
+-- 17715, Atoph the Bloodcursed, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=17715;
+-- 17716, Sangrias Stillblade, [0] AttackRoundBaseTime: 4000, [2] AttackRoundBaseTime: 4000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=4000, RangedBaseAttackTime=4000 WHERE Entry=17716;
 -- 17773, Ossco, [3] [2] AttackRoundBaseTime: 1500, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=17773;
 -- 17814, Lordaeron Watchman, [5] [2] AttackRoundBaseTime: 2000, [5] ModHaste: 1 (was RangedBaseAttackTime: 1900)
@@ -322,6 +334,8 @@ UPDATE creature_template SET MeleeBaseAttackTime=3000, RangedBaseAttackTime=3000
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17860;
 -- 17862, Captain Skarloc, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17862;
+-- 17875, Hunter of the Hand, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=17875;
 -- 17876, Thrall, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=17876;
 -- 17877, Fhwoor, [2] [2] AttackRoundBaseTime: 3000, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -638,6 +652,8 @@ UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000
 UPDATE creature_template SET RangedBaseAttackTime=10000 WHERE Entry=19440;
 -- 19447, Brother Daniels, [13] [2] AttackRoundBaseTime: 1000, [13] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=19447;
+-- 19480, Darkened Spirit, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=19480;
 -- 19486, Sunseeker Chemist, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=19486;
 -- 19505, Sunseeker Channeler, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was RangedBaseAttackTime: 1900)
@@ -698,6 +714,8 @@ UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=20035;
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=20058;
 -- 20059, Sunseeker Netherbinder, [6] [2] AttackRoundBaseTime: 2000, [6] ModHaste: 1 (was RangedBaseAttackTime: 1900)
 UPDATE creature_template SET RangedBaseAttackTime=2000 WHERE Entry=20059;
+-- 20061, Frostbite Invisible Stalker, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20061;
 -- 20155, Hillsbrad Internment Lodge Quest Trigger, [1] [0] AttackRoundBaseTime: 2000, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20155;
 -- 20156, Thrall Quest Trigger, [2] [0] AttackRoundBaseTime: 2000, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -710,12 +728,20 @@ UPDATE creature_template SET RangedBaseAttackTime=1300 WHERE Entry=20216;
 UPDATE creature_template SET RangedBaseAttackTime=1800 WHERE Entry=20257;
 -- 20267, Pandemonius (1), [5] [2] AttackRoundBaseTime: 1200, [5] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=20267;
+-- 20287, Zaxxis Ambusher, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20287;
 -- 20330, Bloodmaul Battle Worg, [1] [2] AttackRoundBaseTime: 1700, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1700 WHERE Entry=20330;
 -- 20372, Jonathan Revah, [4] [0] AttackRoundBaseTime: 2000, [4] [2] AttackRoundBaseTime: 2000, [4] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20372;
 -- 20376, Jerry Carter, [3] [0] AttackRoundBaseTime: 2000, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20376;
+-- 20399, Terror Imp, [0] AttackRoundBaseTime: 1800, [2] AttackRoundBaseTime: 1800 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=1800, RangedBaseAttackTime=1800 WHERE Entry=20399;
+-- 20402, Legion Shocktrooper, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20402;
+-- 20403, Legion Destroyer, [0] AttackRoundBaseTime: 2200, [2] AttackRoundBaseTime: 2200 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2200, RangedBaseAttackTime=2200 WHERE Entry=20403;
 -- 20424, Hillsbrad Peasant, [1] [0] AttackRoundBaseTime: 2000, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20424;
 -- 20433, Hillsbrad Farmer, [1] [0] AttackRoundBaseTime: 2000, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -738,6 +764,8 @@ UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=20643;
 UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=20656;
 -- 20664, Void Traveler (1), [4] [2] AttackRoundBaseTime: 1600, [4] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=20664;
+-- 20669, Shade of Mal'druk, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=20669;
 -- 20671, Ripfang Lynx, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=20671;
 -- 20682, Terokkarantula, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was RangedBaseAttackTime: 1601)
@@ -770,8 +798,14 @@ UPDATE creature_template SET RangedBaseAttackTime=1200 WHERE Entry=21022;
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21041;
 -- 21044, Coilskar Assassin, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21044;
+-- 21078, Farahlon Shardling, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21078;
 -- 21109, Enraged Watery Soul, [2] [0] AttackRoundBaseTime: 2000, [2] [2] AttackRoundBaseTime: 2000, [2] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21109;
+-- 21119, Doomsaw, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21119;
+-- 21120, Doomsaw Target, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21120;
 -- 21129, Scorned Spirit of Earth, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21129;
 -- 21130, Scorned Spirit of Fire, [3] [0] AttackRoundBaseTime: 2000, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -798,6 +832,8 @@ UPDATE creature_template SET MeleeBaseAttackTime=3000, RangedBaseAttackTime=3000
 UPDATE creature_template SET MeleeBaseAttackTime=3000, RangedBaseAttackTime=3000 WHERE Entry=21273;
 -- 21315, Ruul the Darkener, [0] [2] AttackRoundBaseTime: 1400, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1400 WHERE Entry=21315;
+-- 21323, Netherock Crumbler, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21323;
 -- 21341, Victor, [0] [0] AttackRoundBaseTime: 2000, [0] [2] AttackRoundBaseTime: 2000, [0] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21341;
 -- 21342, Alex, [1] [0] AttackRoundBaseTime: 2000, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -812,20 +848,30 @@ UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21373;
 -- 21395, Protean Spawn, [2] [2] AttackRoundBaseTime: 1000, [2] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1000 WHERE Entry=21395;
+-- 21452, Bloodmaul Evil Spirit, [0] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400)
+UPDATE creature_template SET MeleeBaseAttackTime=2000 WHERE Entry=21452;
 -- 21477, Rocknail Flayer, [1] [2] AttackRoundBaseTime: 4000, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=4000 WHERE Entry=21477;
 -- 21478, Rocknail Ripper, [0] [2] AttackRoundBaseTime: 1500, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=21478;
+-- 21514, Gorgrom the Dragon-Eater, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21514;
 -- 21527, Mechanar Crusher (1), [0] [2] AttackRoundBaseTime: 2200, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=2200 WHERE Entry=21527;
 -- 21528, Mechanar Driller (1), [0] [2] AttackRoundBaseTime: 2200, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=2200 WHERE Entry=21528;
 -- 21544, Bloodfalcon (1), [3] [2] AttackRoundBaseTime: 1600, [3] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1600 WHERE Entry=21544;
+-- 21633, Deathbringer Jovaan, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21633;
 -- 21689, Coilfang Frenzy Corpse, [13] [0] AttackRoundBaseTime: 500, [13] [2] AttackRoundBaseTime: 500, [13] ModHaste: 1 (was MeleeBaseAttackTime: 2000, RangedBaseAttackTime: 2000)
 UPDATE creature_template SET MeleeBaseAttackTime=500, RangedBaseAttackTime=500 WHERE Entry=21689;
 -- 21703, Corrupt Fire Totem, [4] [0] AttackRoundBaseTime: 2000, [4] [2] AttackRoundBaseTime: 2000, [4] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21703;
+-- 21706, Corrupted Fire Elemental, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21706;
+-- 21708, Corrupted Earth Elemental, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21708;
 -- 21723, Blackwind Sabercat, [0] [2] AttackRoundBaseTime: 1300, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1300 WHERE Entry=21723;
 -- 21759, Oscillating Frequency Scanner Top Bunny (Caster), [11] [0] AttackRoundBaseTime: 2000, [11] [2] AttackRoundBaseTime: 2000, [11] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
@@ -840,8 +886,20 @@ UPDATE creature_template SET RangedBaseAttackTime=1500 WHERE Entry=21837;
 UPDATE creature_template SET RangedBaseAttackTime=2500 WHERE Entry=21863;
 -- 21875, Shadow of Leotheras, [11] [0] AttackRoundBaseTime: 1800, [11] [2] AttackRoundBaseTime: 1800, [11] ModHaste: 1 (was MeleeBaseAttackTime: 2000, RangedBaseAttackTime: 2000)
 UPDATE creature_template SET MeleeBaseAttackTime=1800, RangedBaseAttackTime=1800 WHERE Entry=21875;
+-- 21894, Xeleth, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21894;
+-- 21925, Avatar of Sathal, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21925;
 -- 21981, Overseer Nuaar, [0] [2] AttackRoundBaseTime: 1700, [0] ModHaste: 1 (was RangedBaseAttackTime: 2000)
 UPDATE creature_template SET RangedBaseAttackTime=1700 WHERE Entry=21981;
+-- 21992, Strength of Earth Totem, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21992;
+-- 21995, Searing Totem, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21995;
+-- 21998, Kor'kron Wind Rider, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=21998;
+-- 22000, Dragonmaw Nether Drake, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=22000;
 -- 22009, Tainted Elemental, [1] [0] AttackRoundBaseTime: 2000, [1] [2] AttackRoundBaseTime: 2000, [1] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=22009;
 -- 22037, Smith Gorlunk, [1] [2] AttackRoundBaseTime: 1500, [1] ModHaste: 1 (was RangedBaseAttackTime: 2000)
@@ -856,6 +914,8 @@ UPDATE creature_template SET RangedBaseAttackTime=3000 WHERE Entry=22105;
 UPDATE creature_template SET MeleeBaseAttackTime=2400, RangedBaseAttackTime=2400 WHERE Entry=22119;
 -- 22120, Fathom Sporebat, [16] [0] AttackRoundBaseTime: 1600, [16] [2] AttackRoundBaseTime: 1600, [16] ModHaste: 1 (was MeleeBaseAttackTime: 2000, RangedBaseAttackTime: 2000)
 UPDATE creature_template SET MeleeBaseAttackTime=1600, RangedBaseAttackTime=1600 WHERE Entry=22120;
+-- 22121, Felfire Summoner, [0] AttackRoundBaseTime: 2000, [2] AttackRoundBaseTime: 2000 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
+UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=22121;
 -- 22122, Cenarion Storm Crow, [3] [0] AttackRoundBaseTime: 2000, [3] [2] AttackRoundBaseTime: 2000, [3] ModHaste: 1 (was MeleeBaseAttackTime: 1400, RangedBaseAttackTime: 1900)
 UPDATE creature_template SET MeleeBaseAttackTime=2000, RangedBaseAttackTime=2000 WHERE Entry=22122;
 -- 22134, Shadowmoon Eye of Kilrogg, [4] [2] AttackRoundBaseTime: 10000, [4] ModHaste: 1 (was RangedBaseAttackTime: 2000)
