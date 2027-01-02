@@ -1,4 +1,5 @@
 -- Creature Expansion from TBC sniffs, only wrong values
+-- Creatures of the dungeons in 0170-0183 are changed there
 -- HealthScalingExpansion is from SMSG_QUERY_CREATURE_RESPONSE, the others are the only Expansion that fits the sniffed health
 -- UnitClass is right for all sniffed creatures
 -- 23385 Simon Unit has HealthScalingExpansion 0 in the sniff, but its health and damage only fit Expansion 1
@@ -327,8 +328,6 @@ UPDATE creature_template SET Expansion=0 WHERE Entry=17555;
 UPDATE creature_template SET Expansion=1 WHERE Entry=17584;
 -- 17586, Vorkhan the Elekk Herder, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=17586;
--- 17653, Shadowmoon Channeler, Level 62, [2] Health: 6571 (was Expansion: 1)
-UPDATE creature_template SET Expansion=0 WHERE Entry=17653;
 -- 17715, Atoph the Bloodcursed, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=17715;
 -- 18021, Defender Kaegan, HealthScalingExpansion: 1 (was Expansion: 0)
@@ -365,8 +364,6 @@ UPDATE creature_template SET Expansion=0 WHERE Entry=18785;
 UPDATE creature_template SET Expansion=0 WHERE Entry=18788;
 -- 18791, Du'ga, HealthScalingExpansion: 0 (was Expansion: 1)
 UPDATE creature_template SET Expansion=0 WHERE Entry=18791;
--- 18798, Skarloc's Mount, Level 65, [1] Health: 5914 (was Expansion: 0)
-UPDATE creature_template SET Expansion=1 WHERE Entry=18798;
 -- 18803, Stillpine Ambassador Frasaboo, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=18803;
 -- 18804, Prospector Nachlan, HealthScalingExpansion: 1 (was Expansion: 0)
@@ -407,8 +404,6 @@ UPDATE creature_template SET Expansion=1 WHERE Entry=19147;
 UPDATE creature_template SET Expansion=1 WHERE Entry=19159;
 -- 19416, Ancient Draenei Spirit, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=19416;
--- 19433, CoT Hillsbrad Despawn Trigger Unit, Level 70, [3] Health: 6986 (was Expansion: 0)
-UPDATE creature_template SET Expansion=1 WHERE Entry=19433;
 -- 19482, Sagan, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=19482;
 -- 19489, Lieutenant-Sorcerer Morran, HealthScalingExpansion: 0 (was Expansion: 1)
@@ -479,8 +474,6 @@ UPDATE creature_template SET Expansion=0 WHERE Entry=20274;
 UPDATE creature_template SET Expansion=0 WHERE Entry=20276;
 -- 20392, Boom Bot Target, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=20392;
--- 20433, Hillsbrad Farmer, Level 5, [5] Health: 102 (was Expansion: 0)
-UPDATE creature_template SET Expansion=1 WHERE Entry=20433;
 -- 20455, Terror Totem, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=20455;
 -- 20513, Honor Hold Defender, HealthScalingExpansion: 0 (was Expansion: 1)
@@ -519,8 +512,6 @@ UPDATE creature_template SET Expansion=0 WHERE Entry=20933;
 UPDATE creature_template SET Expansion=0 WHERE Entry=21157;
 -- 21182, Zeth'Gor Quest Credit Marker, They Must Burn, Tower South, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=21182;
--- 21186, Arcane Warder Target, HealthScalingExpansion: 1 (was Expansion: 0)
-UPDATE creature_template SET Expansion=1 WHERE Entry=21186;
 -- 21210, Invis Deathforge Caster, HealthScalingExpansion: 1 (was Expansion: 0)
 UPDATE creature_template SET Expansion=1 WHERE Entry=21210;
 -- 21334, Veneratus Spawn Node, HealthScalingExpansion: 0 (was Expansion: 1)

@@ -1,4 +1,5 @@
 -- Creature DamageMultiplier for the new damage formula
+-- Creatures of the dungeons in 0170-0183 are changed there
 -- Damage = DamageMultiplier * attack time in seconds * (BaseDamage * (1 -/+ DamageVariance / 2) + AP / 14), 5% less per level below 14
 
 -- Creatures without sniffs keep the average damage from before s2488 (0157)
@@ -4593,22 +4594,14 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17236;
 UPDATE creature_template SET DamageMultiplier=1.2 WHERE Entry=17238;
 -- 17249, Landro Longshot, Level 60, Damage: 103.92 - 137.89 (was DamageMultiplier: 6.60791)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17249;
--- 17259, Bonechewer Hungerer, Level 60, Damage: 342.74 - 470.95 (was DamageMultiplier: 4.8)
-UPDATE creature_template SET DamageMultiplier=3.996 WHERE Entry=17259;
--- 17264, Bonechewer Ravener, Level 61, Damage: 382.19 - 529.09 (was DamageMultiplier: 4.8)
-UPDATE creature_template SET DamageMultiplier=3.996 WHERE Entry=17264;
 -- 17279, Venture Co. Gemologist, Level 6, Damage: 6.47 - 8.42 (was DamageMultiplier: 1.39559)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17279;
--- 17280, Shattered Hand Warhound, Level 59, Damage: 91.27 - 123.62 (was DamageMultiplier: 1.50326)
-UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17280;
 -- 17298, Warlord Sriss'tiz, Level 10, Damage: 13.15 - 17.33 (was DamageMultiplier: 1.68972)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17298;
 -- 17300, Gorgannon, Level 32, Damage: 45.84 - 60.90 (was DamageMultiplier: 2.01913)
 UPDATE creature_template SET DamageMultiplier=1.1 WHERE Entry=17300;
 -- 17304, Overseer Gorthak, Level 29, Damage: 40.97 - 54.32 (was DamageMultiplier: 2)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17304;
--- 17309, Hellfire Watcher, Level 59, Damage: 284.60 - 400.73 (was DamageMultiplier: 5.90033)
-UPDATE creature_template SET DamageMultiplier=5.55 WHERE Entry=17309;
 -- 17314, Whisper, Level 10, Damage: 12.21 - 16.14 (was DamageMultiplier: 1.63681)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17314;
 -- 17320, Bristlelimb Shaman, Level 10, Damage: 12.21 - 16.14 (was DamageMultiplier: 1.63681)
@@ -4649,8 +4642,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17348;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17349;
 -- 17350, Royal Blue Flutterer, Level 16, Damage: 23.34 - 31.01 (was DamageMultiplier: 2)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17350;
--- 17370, Laughing Skull Enforcer, Level 61, Damage: 636.98 - 881.82 (was DamageMultiplier: 19.9964)
-UPDATE creature_template SET DamageMultiplier=3.996 WHERE Entry=17370;
 -- 17372, Timberstrider Fledgling, Level 5, Damage: 5.31 - 6.71 (was DamageMultiplier: 1.3431)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17372;
 -- 17373, Timberstrider, Level 8, Damage: 10.40 - 13.70 (was DamageMultiplier: 1.41404)
@@ -4731,26 +4722,14 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17701;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17713;
 -- 17804, Squire Rowe, Level 52, Damage: 88.33 - 117.21 (was DamageMultiplier: 6.80484)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17804;
--- 17814, Lordaeron Watchman, Level 65, Damage: 801.09 - 1122.29 (was DamageMultiplier: 7.12385)
-UPDATE creature_template SET DamageMultiplier=3.996 WHERE Entry=17814;
--- 17815, Lordaeron Sentry, Level 65, Damage: 801.09 - 1122.29 (was DamageMultiplier: 7.12385)
-UPDATE creature_template SET DamageMultiplier=3.996 WHERE Entry=17815;
--- 17819, Durnholde Sentry, Level 67, Damage: 880.66 - 1238.78 (was DamageMultiplier: 5.45, DamageVariance: 0.38)
-UPDATE creature_template SET DamageMultiplier=3.996, DamageVariance=0.4 WHERE Entry=17819;
 -- 17822, Landen Stilwell, Level 20, Damage: 29.36 - 39.05 (was DamageMultiplier: 2)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17822;
 -- 17834, Lethyn Moonfire, Level 63, Damage: 168.24 - 234.36 (was DamageMultiplier: 3.39399)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17834;
--- 17840, Durnholde Tracking Hound, Level 65, Damage: 387.19 - 542.44 (was DamageMultiplier: 3)
--- [1] Object Guid: Full: 0x2056604600116C000001FA00012CF64B Creature/0 R5528/S506 Map: 560 Entry: 17840 Low: 19723851 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
--- [1] MinDamage: 387.19378662109375, [1] MaxDamage: 542.43853759765625
-UPDATE creature_template SET DamageMultiplier=3.219 WHERE Entry=17840;
 -- 17841, Ysiel Windsinger, Level 68, Damage: 213.96 - 301.23 (was DamageMultiplier: 0.471219)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17841;
 -- 17858, Warden Hamoot, Level 56, Damage: 95.91 - 127.15 (was DamageMultiplier: 6.61112)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17858;
--- 17876, Thrall, Level 67, Damage: 611.57 - 860.26 (was DamageMultiplier: 3.8119, DamageVariance: 0.37)
-UPDATE creature_template SET DamageMultiplier=2.775, DamageVariance=0.4 WHERE Entry=17876;
 -- 17884, Watcher Jhang, Level 63, Damage: 168.24 - 234.36 (was DamageMultiplier: 3.39399)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=17884;
 -- 17887, Void Critter, Level 3, Damage: 2.76 - 3.31 (was DamageMultiplier: 1.27163)
@@ -4777,8 +4756,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18008;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18019;
 -- 18033, Dark Worg, Level 64, Damage: 190.72 - 266.66 (was DamageMultiplier: 1.69717)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18033;
--- 18059, Shattered Hand Warhound (1), Level 69, Damage: 2174.73 - 3070.52 (was DamageMultiplier: 5.26006)
-UPDATE creature_template SET DamageMultiplier=12 WHERE Entry=18059;
 -- 18064, Warmaul Shaman, Level 65, Damage: 186.08 - 260.40 (was DamageMultiplier: 1.4796)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18064;
 -- 18065, Warmaul Brute, Level 67, Damage: 143.25 - 201.50 (was DamageMultiplier: 0.956447)
@@ -4993,10 +4970,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18718;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18719;
 -- 18720, Shadowmaster Grieve, Level 65, Damage: 200.47 - 280.85 (was DamageMultiplier: 1.58308)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18720;
--- 18723, Erozion, Level 70, Damage: 252.48 - 357.01 (was DamageMultiplier: 0.979821)
-UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18723;
--- 18725, Brazen, Level 70, Damage: 252.48 - 357.01 (was DamageMultiplier: 0.753708)
-UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18725;
 -- 18747, Krugosh, Level 65, Damage: 200.47 - 280.85 (was DamageMultiplier: 1.58308)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=18747;
 -- 18749, Dalinna, Level 60, Damage: 55.20 - 76.80 (was DamageMultiplier: 1.11765)
@@ -5181,8 +5154,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=19293;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=19295;
 -- 19299, Deathwhisperer, Level 69, Damage: 804.65 - 1136.09 (was DamageMultiplier: 3.85738)
 UPDATE creature_template SET DamageMultiplier=3.33 WHERE Entry=19299;
--- 19306, Mana Leech, Level 64, Damage: 354.17 - 494.68 (was DamageMultiplier: 3.17671)
-UPDATE creature_template SET DamageMultiplier=2 WHERE Entry=19306;
 -- 19312, Drillmaster Zurok, Level 62, Damage: 478.18 - 665.34 (was DamageMultiplier: 5.41635)
 UPDATE creature_template SET DamageMultiplier=2.775 WHERE Entry=19312;
 -- 19324, Armored Gryphon Destroyer, Level 70, Damage: 124.65 - 165.25 (was DamageMultiplier: 0.0232569)
@@ -5466,10 +5437,6 @@ UPDATE creature_template SET DamageMultiplier=1.1 WHERE Entry=20161;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20194;
 -- 20196, Bloodthirsty Marshfang, Level 62, Damage: 160.08 - 222.54 (was DamageMultiplier: 1.92134)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20196;
--- 20201, Sa'at, Level 73, Damage: 131.11 - 173.81 (was DamageMultiplier: 9.30131)
--- [2] Object Guid: Full: 0x20566021A013BA400001FC00002CF94C Creature/0 R5528/S508 Map: 269 Entry: 20201 Low: 2947404 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
--- [2] MinDamage: 131.113128662109375, [2] MaxDamage: 173.8125457763671875
-UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20201;
 -- 20206, Fei Fei, Level 1, Damage: 1.55 - 1.61 (was DamageMultiplier: 1.43052)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20206;
 -- 20207, Sunfury Bowman, Level 68, Damage: 230.70 - 325.19 (was DamageMultiplier: 1.2645)
@@ -5484,8 +5451,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20215;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20221;
 -- 20248, Sunfury Nethermancer, Level 69, Damage: 224.07 - 315.96 (was DamageMultiplier: 1.08809)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20248;
--- 20263, Mana Leech (1), Level 70, Damage: 1171.65 - 1655.33 (was DamageMultiplier: 2.00677)
-UPDATE creature_template SET DamageMultiplier=5 WHERE Entry=20263;
 -- 20270, Feralfen Druid, Level 62, Damage: 160.08 - 222.54 (was DamageMultiplier: 1.81563)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20270;
 -- 20271, Haelga Slatefist, Level 61, Damage: 1269.84 - 1683.62 (was DamageMultiplier: 5.99892)
@@ -5612,10 +5577,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20510;
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20511;
 -- 20515, Harpax, Level 65, Damage: 400.95 - 561.71 (was DamageMultiplier: 3.16615)
 UPDATE creature_template SET DamageMultiplier=2 WHERE Entry=20515;
--- 20528, Durnholde Tracking Hound (1), Level 69, Damage: 869.89 - 1228.21 (was DamageMultiplier: 4.90939)
--- [0] Object Guid: Full: 0x2056604600116C000001FB0001ACF798 Creature/0 R5528/S507 Map: 560 Entry: 17840 Low: 28112792 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
--- [0] MinDamage: 869.8922119140625, [0] MaxDamage: 1228.2098388671875
-UPDATE creature_template SET DamageMultiplier=6 WHERE Entry=20528;
 -- 20557, Wrath Hound, Level 71, Damage: 192.54 - 272.30 (was DamageMultiplier: 0.807544)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=20557;
 -- 20604, Dugiru, Level 35, Damage: 48.58 - 64.44 (was DamageMultiplier: 1.54577)
@@ -6146,8 +6107,6 @@ UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=23154;
 UPDATE creature_template SET DamageMultiplier=3 WHERE Entry=23164;
 -- 23169, Nethermine Flayer, Level 70, Damage: 252.48 - 357.01 (was DamageMultiplier: 1.07673)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=23169;
--- 23179, Tarren Mill Protector, Level 67, Damage: 1225.45 - 1721.72 (was DamageMultiplier: 7.6342, DamageVariance: 0.37)
-UPDATE creature_template SET DamageMultiplier=3.996, DamageVariance=0.4 WHERE Entry=23179;
 -- 23219, Blackwind Warp Chaser, Level 69, Damage: 241.64 - 341.17 (was DamageMultiplier: 1.1689)
 UPDATE creature_template SET DamageMultiplier=1 WHERE Entry=23219;
 -- 23264, Overmine Flayer, Level 71, Damage: 256.71 - 363.07 (was DamageMultiplier: 1.07673)

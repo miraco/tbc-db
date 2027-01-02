@@ -1,4 +1,5 @@
 -- Creature PowerMultiplier from TBC sniffs, only wrong values
+-- Creatures of the dungeons in 0170-0183 are changed there
 -- Mana = BaseMana * PowerMultiplier, EnergyMulti is from SMSG_QUERY_CREATURE_RESPONSE
 -- BaseMana and UnitClass did not change, so creatures without sniffs keep their mana
 
@@ -154,8 +155,6 @@ UPDATE creature_template SET PowerMultiplier=3 WHERE Entry=18937;
 UPDATE creature_template SET PowerMultiplier=3 WHERE Entry=18939;
 -- 19140, Mag'har Pitfighter, EnergyMulti: 2 (was PowerMultiplier: 1)
 UPDATE creature_template SET PowerMultiplier=2 WHERE Entry=19140;
--- 19167, Bloodwarder Slayer, EnergyMulti: 3 (was PowerMultiplier: 1)
-UPDATE creature_template SET PowerMultiplier=3 WHERE Entry=19167;
 -- 19181, Lemla Hopewing, EnergyMulti: 3 (was PowerMultiplier: 1)
 UPDATE creature_template SET PowerMultiplier=3 WHERE Entry=19181;
 -- 19480, Darkened Spirit, EnergyMulti: 2 (was PowerMultiplier: 1)
@@ -202,10 +201,6 @@ UPDATE creature_template SET PowerMultiplier=0.4 WHERE Entry=20498;
 UPDATE creature_template SET PowerMultiplier=0.2 WHERE Entry=20710;
 -- 20800, Forgemaster Morug, EnergyMulti: 3 (was PowerMultiplier: 1)
 UPDATE creature_template SET PowerMultiplier=3 WHERE Entry=20800;
--- 20885, Dalliah the Doomsayer, EnergyMulti: 10 (was PowerMultiplier: 1)
-UPDATE creature_template SET PowerMultiplier=10 WHERE Entry=20885;
--- 20886, Wrath-Scryer Soccothrates, EnergyMulti: 10 (was PowerMultiplier: 1)
-UPDATE creature_template SET PowerMultiplier=10 WHERE Entry=20886;
 -- 20932, Nuramoc, EnergyMulti: 4 (was PowerMultiplier: 1)
 UPDATE creature_template SET PowerMultiplier=4 WHERE Entry=20932;
 -- 21073, Enraged Earthen Soul, EnergyMulti: 0.01 (was PowerMultiplier: 1)
@@ -288,5 +283,3 @@ UPDATE creature_template SET PowerMultiplier=2 WHERE Entry=24818;
 UPDATE creature_template SET PowerMultiplier=2 WHERE Entry=24819;
 -- 27946, Silvermoon Dragonhawk, EnergyMulti: 3 (was PowerMultiplier: 1)
 UPDATE creature_template SET PowerMultiplier=3 WHERE Entry=27946;
--- 18093, Tarren Mill Protector, Level 72, Mana: 16545 (was PowerMultiplier: 2.9)
-UPDATE creature_template SET PowerMultiplier=5 WHERE Entry=18093;

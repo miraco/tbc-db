@@ -1,4 +1,5 @@
 -- Creature HealthMultiplier, Health = BaseHealth of the Expansion * HealthMultiplier
+-- Creatures of the dungeons in 0170-0183 are changed there
 
 -- Creatures without sniffs keep the health they had before the rework, only needed where the BaseHealth changed (0158)
 -- The listed creatures are sniffed and their HealthMultiplier is right
@@ -7423,8 +7424,6 @@ UPDATE creature_template SET MinLevelHealth=4979, MaxLevelHealth=4979 WHERE Entr
 UPDATE creature_template SET MaxLevelHealth=732 WHERE Entry=17409;
 -- 17412, Phaedra, Level 27, Health: 690 (was HealthMultiplier: 1, MinLevelHealth: 700, MaxLevelHealth: 3100)
 UPDATE creature_template SET MaxLevelHealth=690 WHERE Entry=17412;
--- 17416, Orc Captive, Level 60, [4] Health: 10104, [4] ClassId: 8 (was HealthMultiplier: 2.9, Expansion: 1, MinLevelHealth: 10100, MaxLevelHealth: 18000)
-UPDATE creature_template SET MinLevelHealth=10104, MaxLevelHealth=10104 WHERE Entry=17416;
 -- 17423, Harbinger Mikolaas, Level 20, Health: 433 (was HealthMultiplier: 1, MinLevelHealth: 3900, MaxLevelHealth: 3900)
 UPDATE creature_template SET MinLevelHealth=433, MaxLevelHealth=433 WHERE Entry=17423;
 -- 17424, Anchorite Paetheus, Level 17, Health: 350 (was HealthMultiplier: 1, MinLevelHealth: 200, MaxLevelHealth: 200)
@@ -7573,8 +7572,6 @@ UPDATE creature_template SET MinLevelHealth=2442, MaxLevelHealth=2442 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=484, MaxLevelHealth=484 WHERE Entry=17649;
 -- 17650, Prince Malchezaar's Axes, Level 73, [2] Health: 7588, [2] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=7588, MaxLevelHealth=7588 WHERE Entry=17650;
--- 17653, Shadowmoon Channeler, Level 62, [2] Health: 6571, HpMulti: 2.9, HealthScalingExpansion: 0, UnitClass: 8 (was HealthMultiplier: 2.9, Expansion: 1, MinLevelHealth: 10843, MaxLevelHealth: 10843)
-UPDATE creature_template SET MinLevelHealth=6571, MaxLevelHealth=6571 WHERE Entry=17653;
 -- 17655, Blacksmith Frances, Level 15, [15] Health: 328, [15] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 270, MaxLevelHealth: 270)
 UPDATE creature_template SET MinLevelHealth=328, MaxLevelHealth=328 WHERE Entry=17655;
 -- 17656, Heron Skygaze, Level 14, [12] Health: 300, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 340, MaxLevelHealth: 340)
@@ -7632,9 +7629,6 @@ UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=17
 UPDATE creature_template SET MinLevelHealth=3082, MaxLevelHealth=3082 WHERE Entry=17804;
 -- 17807, Master Kelerun Bloodmourn, Level 30, Health: 811 (was HealthMultiplier: 1, MinLevelHealth: 900, MaxLevelHealth: 900)
 UPDATE creature_template SET MinLevelHealth=811, MaxLevelHealth=811 WHERE Entry=17807;
--- 17820, Durnholde Rifleman, Level 67, [1] Health: 18345, HpMulti: 2.9, HealthScalingExpansion: 1, UnitClass: 1
--- 17820, Durnholde Rifleman, Level 71, [0] Health: 20825, HpMulti: 2.9, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 2.9, Expansion: 1, MinLevelHealth: 17736, MaxLevelHealth: 18345)
-UPDATE creature_template SET MinLevelHealth=18345 WHERE Entry=17820;
 -- 17824, Captured Sunhawk Agent, Level 16, Health: 356 (was HealthMultiplier: 1, MinLevelHealth: 310, MaxLevelHealth: 310)
 UPDATE creature_template SET MinLevelHealth=356, MaxLevelHealth=356 WHERE Entry=17824;
 -- 17825, Interrogator Elysia, Level 19, Health: 404 (was HealthMultiplier: 1, MinLevelHealth: 400, MaxLevelHealth: 400)
@@ -7662,16 +7656,12 @@ UPDATE creature_template SET MinLevelHealth=5527, MaxLevelHealth=5527 WHERE Entr
 -- 17858, Warden Hamoot, Level 56, [2] Health: 2699, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1
 -- 17858, Warden Hamoot, Level 58, [2] Health: 2871, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 807, MaxLevelHealth: 826)
 UPDATE creature_template SET MinLevelHealth=2699, MaxLevelHealth=2784 WHERE Entry=17858;
--- 17862, Captain Skarloc, Level 68, [1] Health: 62796, [1] ClassId: 2 (was HealthMultiplier: 12, Expansion: 1, MinLevelHealth: 60108, MaxLevelHealth: 60108)
-UPDATE creature_template SET MinLevelHealth=62796, MaxLevelHealth=62796 WHERE Entry=17862;
 -- 17865, Matis, Level 18, Health: 1131 (was HealthMultiplier: 3, MinLevelHealth: 213, MaxLevelHealth: 213)
 UPDATE creature_template SET MinLevelHealth=1131, MaxLevelHealth=1131 WHERE Entry=17865;
 -- 17866, Khn'nix, Level 66, [8] Health: 4892, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3800, MaxLevelHealth: 3800)
 UPDATE creature_template SET MinLevelHealth=4892, MaxLevelHealth=4892 WHERE Entry=17866;
 -- 17874, Image of Velen, Level 70, Health: 972000 (was HealthMultiplier: 300, MinLevelHealth: 6920, MaxLevelHealth: 6920)
 UPDATE creature_template SET MinLevelHealth=972000, MaxLevelHealth=972000 WHERE Entry=17874;
--- 17876, Thrall, Level 67, [1] Health: 37956, HpMulti: 6, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 6, Expansion: 1, MinLevelHealth: 38000, MaxLevelHealth: 38000)
-UPDATE creature_template SET MinLevelHealth=37956, MaxLevelHealth=37956 WHERE Entry=17876;
 -- 17877, Fhwoor, Level 65, [2] Health: 14193, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 6900, MaxLevelHealth: 6900)
 UPDATE creature_template SET MinLevelHealth=14193, MaxLevelHealth=14193 WHERE Entry=17877;
 -- 17883, Velen Event Trigger, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
@@ -7718,8 +7708,6 @@ UPDATE creature_template SET MinLevelHealth=3367, MaxLevelHealth=3367 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=4781, MaxLevelHealth=4781 WHERE Entry=17969;
 -- 17974, Captured Sunhawk Agent Invisible Trigger, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=17974;
--- 17977, Warp Splinter, Level 72, [1] Health: 132840, HpMulti: 18, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 18, Expansion: 1, MinLevelHealth: 191408, MaxLevelHealth: 191408)
-UPDATE creature_template SET MinLevelHealth=132840, MaxLevelHealth=132840 WHERE Entry=17977;
 -- 17979, Bloodmyst Tesla Coil, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=17979;
 -- 17982, Demolitionist Legoso, Level 20, Health: 1299 (was HealthMultiplier: 3, MinLevelHealth: 1100, MaxLevelHealth: 1100)
@@ -7849,12 +7837,6 @@ UPDATE creature_template SET MinLevelHealth=4120, MaxLevelHealth=4120 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=2010, MaxLevelHealth=2010 WHERE Entry=18165;
 -- 18166, Khadgar, Level 71, [4] Health: 15081, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 7500, MaxLevelHealth: 7500)
 UPDATE creature_template SET MinLevelHealth=15081, MaxLevelHealth=15081 WHERE Entry=18166;
--- 18170, Infinite Slayer, Level 68, [2] Health: 18972, [2] ClassId: 1 (was HealthMultiplier: 2.9, Expansion: 1, MinLevelHealth: 18972, MaxLevelHealth: 18972)
-UPDATE creature_template SET MinLevelHealth=18345 WHERE Entry=18170;
--- 18171, Infinite Defiler, Level 68, [3] Health: 15176, [3] ClassId: 2 (was HealthMultiplier: 2.9, Expansion: 1, MinLevelHealth: 15176, MaxLevelHealth: 15176)
-UPDATE creature_template SET MinLevelHealth=14674 WHERE Entry=18171;
--- 18172, Infinite Saboteur, Level 68, [4] Health: 15176, [4] ClassId: 2 (was HealthMultiplier: 2.9, Expansion: 1, MinLevelHealth: 15176, MaxLevelHealth: 15176)
-UPDATE creature_template SET MinLevelHealth=14674 WHERE Entry=18172;
 -- 18173, Bloodmyst Elekk Dismounter, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18173;
 -- 18180, Hemet Nesingwary, Level 70, [3] MaxHealth: 20958, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
@@ -8045,8 +8027,6 @@ UPDATE creature_template SET MinLevelHealth=5060, MaxLevelHealth=5060 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=10350, MaxLevelHealth=10350 WHERE Entry=18354;
 -- 18369, Corki, Level 60, [1] Health: 24895, HpMulti: 5, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 5, Expansion: 1, MinLevelHealth: 25000, MaxLevelHealth: 25000)
 UPDATE creature_template SET MinLevelHealth=24895, MaxLevelHealth=24895 WHERE Entry=18369;
--- 18371, Shirrak the Dead Watcher, Level 66, [4] Health: 77049, [4] ClassId: 2 (was HealthMultiplier: 15.75, Expansion: 1, MinLevelHealth: 77409, MaxLevelHealth: 77409)
-UPDATE creature_template SET MinLevelHealth=77049, MaxLevelHealth=77049 WHERE Entry=18371;
 -- 18382, Mycah, Level 64, [1] Health: 4572, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6300, MaxLevelHealth: 6300)
 UPDATE creature_template SET MinLevelHealth=4572, MaxLevelHealth=4572 WHERE Entry=18382;
 -- 18383, Kurgatok, Level 63, [15] Health: 5527, [15] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 2800, MaxLevelHealth: 4400)
@@ -8224,14 +8204,8 @@ UPDATE creature_template SET MinLevelHealth=4274, MaxLevelHealth=4422 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=6761, MaxLevelHealth=6761 WHERE Entry=18596;
 -- 18597, Sha'nir, Level 69, [8] Health: 6761, [8] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 2900, MaxLevelHealth: 2900)
 UPDATE creature_template SET MinLevelHealth=6761, MaxLevelHealth=6761 WHERE Entry=18597;
--- 18598, Orc Prisoner, Level 65, [3] Health: 5914, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 8700, MaxLevelHealth: 8700)
-UPDATE creature_template SET MinLevelHealth=5914, MaxLevelHealth=5914 WHERE Entry=18598;
 -- 18600, Injured Refugee, Level 70, [8] Health: 5589, [8] ClassId: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 7400, MaxLevelHealth: 7400)
 UPDATE creature_template SET MinLevelHealth=5589, MaxLevelHealth=5589 WHERE Entry=18600;
--- 18607, Keli'dan the Breaker (1), Level 72, [1] Health: 103320, [1] ClassId: 8 (was HealthMultiplier: 20, Expansion: 1, MinLevelHealth: 103302, MaxLevelHealth: 103302)
-UPDATE creature_template SET MinLevelHealth=103320, MaxLevelHealth=103320 WHERE Entry=18607;
--- 18613, Orc Captive (1), Level 69, [0] Health: 18530, [0] ClassId: 8 (was HealthMultiplier: 3.915, Expansion: 1, MinLevelHealth: 16587, MaxLevelHealth: 18016)
-UPDATE creature_template SET MinLevelHealth=17931, MaxLevelHealth=19144 WHERE Entry=18613;
 -- 18622, Iz'zard, Level 65, [5] Health: 14193, [5] ClassId: 2 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 14000, MaxLevelHealth: 14000)
 UPDATE creature_template SET MinLevelHealth=14193, MaxLevelHealth=14193 WHERE Entry=18622;
 -- 18626, Trainee Alcor, Level 60, [6] Health: 3052, [6] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 3000, MaxLevelHealth: 3000)
@@ -8240,40 +8214,17 @@ UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entry=18627;
 -- 18629, Instructor Cel, Level 70, [3] Health: 6986, [3] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=18629;
--- 18644, Tarren Mill Peasant, Level 15, [1] Health: 328, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8900, MaxLevelHealth: 8900)
-UPDATE creature_template SET MinLevelHealth=328, MaxLevelHealth=328 WHERE Entry=18644;
--- 18646, Tarren Mill Horsehand, Level 15, [6] Health: 328, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 6000, MaxLevelHealth: 6000)
-UPDATE creature_template SET MinLevelHealth=328, MaxLevelHealth=328 WHERE Entry=18646;
 -- 18648, Stonegazer, Level 64, [0] Health: 20003, HpMulti: 3.5, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3.5, Expansion: 1, MinLevelHealth: 20002, MaxLevelHealth: 20002)
 UPDATE creature_template SET MinLevelHealth=20003, MaxLevelHealth=20003 WHERE Entry=18648;
--- 18649, Innkeeper Monica, Level 1, [7] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1
--- 18649, Innkeeper Monica, Level 2, [0] Health: 55, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 5100, MaxLevelHealth: 8500)
-UPDATE creature_template SET MinLevelHealth=55, MaxLevelHealth=55 WHERE Entry=18649;
--- 18650, Tarren Mill Horse, Level 5, [3] Health: 102, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18650;
--- 18651, Young Blanchy, Level 2, [0] Health: 55, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8500, MaxLevelHealth: 8500)
-UPDATE creature_template SET MinLevelHealth=55, MaxLevelHealth=55 WHERE Entry=18651;
 -- 18652, Zahlia, Level 69, [5] Health: 6761, [5] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4900, MaxLevelHealth: 4900)
 UPDATE creature_template SET MinLevelHealth=6761, MaxLevelHealth=6761 WHERE Entry=18652;
 -- 18653, Seth, Level 1, [4] Health: 42, [4] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4300, MaxLevelHealth: 4300)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18653;
 -- 18654, Crowd Murmur Helper, Level 70, [4] Health: 6986, [4] ClassId: 1 (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=18654;
--- 18655, Jay Lemieux, Level 1, [0] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 5500, MaxLevelHealth: 5500)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18655;
--- 18656, Julie Honeywell, Level 1, [3] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 11000, MaxLevelHealth: 11000)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18656;
--- 18657, Tarren Mill Fisherman, Level 23, [0] Health: 617, HpMulti: 1.02, HealthScalingExpansion: 0, UnitClass: 1
--- 18657, Tarren Mill Fisherman, Level 24, [0] Health: 664, HpMulti: 1.02, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.02, Expansion: 0, MinLevelHealth: 11000, MaxLevelHealth: 33000)
-UPDATE creature_template SET MinLevelHealth=617, MaxLevelHealth=664 WHERE Entry=18657;
 -- 18662, Orc Ancestor, Level 67, Health: 3728 (was HealthMultiplier: 1, MinLevelHealth: 8545, MaxLevelHealth: 8780)
 -- 18662, Orc Ancestor, Level 68, Health: 3834
 UPDATE creature_template SET MinLevelHealth=3728, MaxLevelHealth=3834 WHERE Entry=18662;
--- 18664, Aged Dalaran Wizard, Level 60, [2] Health: 2136, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 8
--- 18664, Aged Dalaran Wizard, Level 61, [0] Health: 2201, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 6700, MaxLevelHealth: 24000)
-UPDATE creature_template SET MinLevelHealth=2073, MaxLevelHealth=2201 WHERE Entry=18664;
--- 18667, Blackheart the Inciter, Level 72, [0] Health: 138375, [0] ClassId: 1 (was HealthMultiplier: 18.75, Expansion: 1, MinLevelHealth: 110750, MaxLevelHealth: 110750)
-UPDATE creature_template SET MinLevelHealth=138375, MaxLevelHealth=138375 WHERE Entry=18667;
 -- 18668, Vaeron Kormar, Level 1, [5] MaxHealth: 40, [5] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 760, MaxLevelHealth: 760)
 -- [5] Object Guid: Full: 0x2056604240123B000000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18668 (Vaeron Kormar) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
 UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18668;
@@ -8283,8 +8234,6 @@ UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18
 -- 18671, Priest Ennas, Level 1, [10] MaxHealth: 40, [10] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 6400, MaxLevelHealth: 6400)
 -- [10] Object Guid: Full: 0x2056604240123BC00000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18671 (Priest Ennas) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
 UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18671;
--- 18672, Thomas Yance, Level 40, [0] Health: 1753, HpMulti: 1.15, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.15, Expansion: 0, MinLevelHealth: 10000, MaxLevelHealth: 10000)
-UPDATE creature_template SET MinLevelHealth=1753, MaxLevelHealth=1753 WHERE Entry=18672;
 -- 18675, Soolaveen, Level 70, [0] Health: 4890, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3200, MaxLevelHealth: 3200)
 UPDATE creature_template SET MinLevelHealth=4890, MaxLevelHealth=4890 WHERE Entry=18675;
 -- 18690, Morcrush, Level 68, [0] Health: 14981, HpMulti: 2.29, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 2, Expansion: 1, MinLevelHealth: 13084, MaxLevelHealth: 13084)
@@ -8307,8 +8256,6 @@ UPDATE creature_template SET MinLevelHealth=4979, MaxLevelHealth=4979 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=5914, MaxLevelHealth=5914 WHERE Entry=18718;
 -- 18719, Shadowy Advisor, Level 63, [1] Health: 4422, [1] ClassId: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3700, MaxLevelHealth: 3700)
 UPDATE creature_template SET MinLevelHealth=4422, MaxLevelHealth=4422 WHERE Entry=18719;
--- 18723, Erozion, Level 70, [1] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
-UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=18723;
 -- 18724, Melaya Tassier, Level 1, [6] MaxHealth: 40, [6] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 -- [6] Object Guid: Full: 0x20566042401249000000120000231A97 Creature/0 R5528/S18 Map: 530 Entry: 18724 (Melaya Tassier) Low: 2300567 (dump_2.5.6.71321_2027silvermoon.pkt)
 UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18724;
@@ -8370,8 +8317,6 @@ UPDATE creature_template SET MinLevelHealth=6473, MaxLevelHealth=6473 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=3357, MaxLevelHealth=3357 WHERE Entry=18776;
 -- 18777, Jelena Nightsky, Level 60, [20] Health: 3357, HpMulti: 1.1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.1, Expansion: 0, MinLevelHealth: 1800, MaxLevelHealth: 1800)
 UPDATE creature_template SET MinLevelHealth=3357, MaxLevelHealth=3357 WHERE Entry=18777;
--- 18778, Cosmetic Raging Soul, Level 65, [2] Health: 3785, [2] ClassId: 2 (was HealthMultiplier: 0.8, Expansion: 1, MinLevelHealth: 995, MaxLevelHealth: 995)
-UPDATE creature_template SET MinLevelHealth=3914, MaxLevelHealth=3914 WHERE Entry=18778;
 -- 18779, Hurnak Grimmord, Level 60, [12] Health: 3357, HpMulti: 1.1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.1, Expansion: 0, MinLevelHealth: 3900, MaxLevelHealth: 3900)
 UPDATE creature_template SET MinLevelHealth=3357, MaxLevelHealth=3357 WHERE Entry=18779;
 -- 18781, Faenel the Drunkard, Level 50, [9] Health: 1551, [9] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 4550, MaxLevelHealth: 4550)
@@ -8389,10 +8334,6 @@ UPDATE creature_template SET MinLevelHealth=433, MaxLevelHealth=433 WHERE Entry=
 UPDATE creature_template SET MinLevelHealth=10572, MaxLevelHealth=10572 WHERE Entry=18791;
 -- 18792, Harassed Citizen, Level 8, [23] Health: 150, [23] ClassId: 8 (was HealthMultiplier: 1.05, Expansion: 0, MinLevelHealth: 4600, MaxLevelHealth: 6400)
 UPDATE creature_template SET MinLevelHealth=100, MaxLevelHealth=187 WHERE Entry=18792;
--- 18793, Invisible Target, Level 1, [82] Health: 42, [82] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18793;
--- 18798, Skarloc's Mount, Level 65, [1] Health: 5914, [1] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18798;
 -- 18799, Silvermoon Citizen, Level 1, [3] MaxHealth: 40, [3] ClassId: 8 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 -- [3] Object Guid: Full: 0x2056604240125BC00000120002231A97 Creature/0 R5528/S18 Map: 530 Entry: 18799 (Silvermoon Citizen) Low: 35854999 (dump_2.5.6.71321_2027silvermoon.pkt)
 UPDATE creature_template SET MinLevelHealth=40, MaxLevelHealth=40 WHERE Entry=18799;
@@ -8453,10 +8394,6 @@ UPDATE creature_template SET MinLevelHealth=5377, MaxLevelHealth=5561 WHERE Entr
 -- 18882, Sundered Thunderer, Level 68, [0] Health: 5561, HpMulti: 0.85, HealthScalingExpansion: 1, UnitClass: 1
 -- 18882, Sundered Thunderer, Level 69, [0] Health: 5747, HpMulti: 0.85, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 0.85, Expansion: 1, MinLevelHealth: 5600, MaxLevelHealth: 5800)
 UPDATE creature_template SET MinLevelHealth=5561, MaxLevelHealth=5747 WHERE Entry=18882;
--- 18887, Taretha, Level 25, [1] Health: 699, [1] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8500, MaxLevelHealth: 8500)
-UPDATE creature_template SET MinLevelHealth=699, MaxLevelHealth=699 WHERE Entry=18887;
--- 18891, Spy To'gun, Level 70, [77] Health: 6986, [77] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 7600, MaxLevelHealth: 7600)
-UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=18891;
 -- 18893, Spymistress Mehlisah Highcrown, Level 70, [11] Health: 5589, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 8500, MaxLevelHealth: 8500)
 UPDATE creature_template SET MinLevelHealth=5589, MaxLevelHealth=5589 WHERE Entry=18893;
 -- 18895, Ear-Biter, Level 70, Health: 349300 (was HealthMultiplier: 50, MinLevelHealth: 6800, MaxLevelHealth: 6800)
@@ -8544,9 +8481,6 @@ UPDATE creature_template SET MinLevelHealth=14193, MaxLevelHealth=14193 WHERE En
 UPDATE creature_template SET MinLevelHealth=186, MaxLevelHealth=186 WHERE Entry=18954;
 -- 18955, Camera Shaker - 30-90 seconds, Level 1, [2] Health: 42, [2] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=18955;
--- 18956, Lakka, Level 67, [0] MaxHealth: 6326, [0] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 8700, MaxLevelHealth: 8700)
--- [0] Object Guid: Full: 0x2056604580128300000266000038E2F5 Creature/0 R5528/S614 Map: 556 Entry: 18956 Low: 3728117 (dump_2.5.6.71321_sethekk-sp.pkt)
-UPDATE creature_template SET MinLevelHealth=6326, MaxLevelHealth=6326 WHERE Entry=18956;
 -- 18957, Innkeeper Grilka, Level 65, [11] Health: 6210, [11] ClassId: 1 (was HealthMultiplier: 1.05, Expansion: 1, MinLevelHealth: 5700, MaxLevelHealth: 5700)
 UPDATE creature_template SET MinLevelHealth=6210, MaxLevelHealth=6210 WHERE Entry=18957;
 -- 18959, Dod'ss, Level 65, [14] Health: 5914, [14] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1200, MaxLevelHealth: 16000)
@@ -9059,9 +8993,6 @@ UPDATE creature_template SET MinLevelHealth=2614, MaxLevelHealth=2699 WHERE Entr
 -- 19432, Injured Grunt, Level 58, [1] Health: 8613, HpMulti: 3, HealthScalingExpansion: 0, UnitClass: 1
 -- 19432, Injured Grunt, Level 59, [0] Health: 8883, HpMulti: 3, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 0, MinLevelHealth: 6195, MaxLevelHealth: 6665)
 UPDATE creature_template SET MinLevelHealth=8352, MaxLevelHealth=8883 WHERE Entry=19432;
--- 19433, CoT Hillsbrad Despawn Trigger Unit, Level 70, [3] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
--- 19433, CoT Hillsbrad Despawn Trigger Unit, Level 74, [1] Health: 7804, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=19433;
 -- 19435, Dark Cleric Malod, Level 68, [9] Health: 4580, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3100, MaxLevelHealth: 3100)
 UPDATE creature_template SET MinLevelHealth=4580, MaxLevelHealth=4580 WHERE Entry=19435;
 -- 19436, Supply Master Broog, Level 65, [10] Health: 5914, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3000, MaxLevelHealth: 3000)
@@ -9145,8 +9076,6 @@ UPDATE creature_template SET MinLevelHealth=13522, MaxLevelHealth=13972 WHERE En
 UPDATE creature_template SET MinLevelHealth=9780, MaxLevelHealth=9780 WHERE Entry=19502;
 -- 19504, Scryer Guardian, Level 70, Health: 5589 (was HealthMultiplier: 1, MinLevelHealth: 6500, MaxLevelHealth: 6500)
 UPDATE creature_template SET MinLevelHealth=5589, MaxLevelHealth=5589 WHERE Entry=19504;
--- 19513, Mutate Fear-Shrieker, Level 70, [0] Health: 20958, HpMulti: 2.25, HealthScalingExpansion: 1, UnitClass: 1 (HpMulti does not match the sniffed health) (was HealthMultiplier: 2.25, Expansion: 1, MinLevelHealth: 15719, MaxLevelHealth: 15719)
-UPDATE creature_template SET HealthMultiplier=3, MinLevelHealth=20958, MaxLevelHealth=20958 WHERE Entry=19513;
 -- 19514, Al'ar, Level 73, [0] Health: 3035200, HpMulti: 400, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 400, Expansion: 1, MinLevelHealth: 2800000, MaxLevelHealth: 2800000)
 UPDATE creature_template SET MinLevelHealth=3035200, MaxLevelHealth=3035200 WHERE Entry=19514;
 -- 19518, Feranin, Level 70, Health: 5589 (was HealthMultiplier: 1, MinLevelHealth: 8000, MaxLevelHealth: 8000)
@@ -9193,8 +9122,6 @@ UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=19
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=19550;
 -- 19551, Ember of Al'ar, Level 70, [13] Health: 69860, HpMulti: 10, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 10, Expansion: 1, MinLevelHealth: 69000, MaxLevelHealth: 69000)
 UPDATE creature_template SET MinLevelHealth=69860, MaxLevelHealth=69860 WHERE Entry=19551;
--- 19555, TK Atrium Channel Target, Level 70, [4] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=19555;
 -- 19565, Enormous Void Storm, Level 70, Health: 4050 (was HealthMultiplier: 1, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=19565;
 -- 19570, Rocket-Chief Fuselage, Level 70, [3] Health: 9431, HpMulti: 1.35, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 6800, MaxLevelHealth: 6800)
@@ -9222,8 +9149,6 @@ UPDATE creature_template SET MinLevelHealth=17742, MaxLevelHealth=17742 WHERE En
 UPDATE creature_template SET MinLevelHealth=17742, MaxLevelHealth=17742 WHERE Entry=19583;
 -- 19590, Thrall Event Generator, Level 70, [0] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=19590;
--- 19598, Mutate Fleshlasher, Level 70, [0] Health: 5589, HpMulti: 0.7, HealthScalingExpansion: 1, UnitClass: 1 (HpMulti does not match the sniffed health) (was HealthMultiplier: 0.7, Expansion: 1, MinLevelHealth: 4890, MaxLevelHealth: 4890)
-UPDATE creature_template SET HealthMultiplier=0.8, MinLevelHealth=5589, MaxLevelHealth=5589 WHERE Entry=19598;
 -- 19606, Grek, Level 65, [11] Health: 11828, [11] ClassId: 1 (was HealthMultiplier: 2, Expansion: 1, MinLevelHealth: 5400, MaxLevelHealth: 5400)
 UPDATE creature_template SET MinLevelHealth=11828, MaxLevelHealth=11828 WHERE Entry=19606;
 -- 19607, Grek's Riding Wolf, Level 64, [10] Health: 5715, [10] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 3800, MaxLevelHealth: 3800)
@@ -9429,8 +9354,6 @@ UPDATE creature_template SET MinLevelHealth=349300, MaxLevelHealth=349300 WHERE 
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=19860;
 -- 19861, Bip Nigstrom, Level 70, [3] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5400, MaxLevelHealth: 5400)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=19861;
--- 19865, Mutate Horror, Level 70, [1] Health: 20259, HpMulti: 2.25, HealthScalingExpansion: 1, UnitClass: 1 (HpMulti does not match the sniffed health) (was HealthMultiplier: 2.25, Expansion: 1, MinLevelHealth: 15719, MaxLevelHealth: 15719)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=20259, MaxLevelHealth=20259 WHERE Entry=19865;
 -- 19866, Invis East KV Rune, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=19866;
 -- 19867, Invis NE KV Rune, Level 1, [0] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
@@ -9589,10 +9512,6 @@ UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=20142;
 -- 20143, Void Spawner - Quest - Warp Rifts, Level 60, Health: 4979 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=4979, MaxLevelHealth=4979 WHERE Entry=20143;
--- 20155, Hillsbrad Internment Lodge Quest Trigger, Level 70, [1] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=20155;
--- 20156, Thrall Quest Trigger, Level 70, [2] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=20156;
 -- 20158, Slime-Covered Corpse, Level 65, [1] Health: 4731, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1.3832, Expansion: 1, MinLevelHealth: 7060, MaxLevelHealth: 7060)
 UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=4731, MaxLevelHealth=4731 WHERE Entry=20158;
 -- 20159, Magister Aledis, Level 62, [0] Health: 5347, HpMulti: 1.43, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 1.43, Expansion: 1, MinLevelHealth: 5200, MaxLevelHealth: 5200)
@@ -9601,9 +9520,6 @@ UPDATE creature_template SET MinLevelHealth=5347, MaxLevelHealth=5347 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=8540, MaxLevelHealth=8540 WHERE Entry=20194;
 -- 20197, Bogflare Needler, Level 62, [7] Health: 5341, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5400, MaxLevelHealth: 5400)
 UPDATE creature_template SET MinLevelHealth=5341, MaxLevelHealth=5341 WHERE Entry=20197;
--- 20201, Sa'at, Level 73, [67] MaxHealth: 4399, [67] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 7800, MaxLevelHealth: 7800)
--- [67] Object Guid: Full: 0x20566021A013BA400001FC00002CF94C Creature/0 R5528/S508 Map: 269 Entry: 20201 Low: 2947404 (dump_2.5.6.71321_ohf-bm-beastlore.pkt)
-UPDATE creature_template SET MinLevelHealth=4399, MaxLevelHealth=4399 WHERE Entry=20201;
 -- 20203, Nether Technician, Level 67, [0] Health: 8540, HpMulti: 1.35, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 1700, MaxLevelHealth: 1700)
 UPDATE creature_template SET MinLevelHealth=8540, MaxLevelHealth=8540 WHERE Entry=20203;
 -- 20204, Action Jaxon, Level 70, [8] Health: 6986, [8] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 1073, MaxLevelHealth: 1073)
@@ -9658,8 +9574,6 @@ UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=20250;
 -- 20251, Honor Hold Scout Archery Target, Level 60, [6] Health: 6722, HpMulti: 1.35, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 881, MaxLevelHealth: 881)
 UPDATE creature_template SET MinLevelHealth=6722, MaxLevelHealth=6722 WHERE Entry=20251;
--- 20267, Pandemonius (1), Level 72, [5] Health: 119556, [5] ClassId: 1 (was HealthMultiplier: 16.2, Expansion: 1, MinLevelHealth: 119556, MaxLevelHealth: 121000)
-UPDATE creature_template SET MaxLevelHealth=119556 WHERE Entry=20267;
 -- 20269, Montok Redhands, Level 61, [8] Health: 157200, [8] ClassId: 1 (was HealthMultiplier: 50, Expansion: 1, MinLevelHealth: 6500, MaxLevelHealth: 6500)
 UPDATE creature_template SET MinLevelHealth=157200, MaxLevelHealth=157200 WHERE Entry=20269;
 -- 20271, Haelga Slatefist, Level 61, [1] Health: 157200, [1] ClassId: 1 (was HealthMultiplier: 50, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
@@ -9711,10 +9625,6 @@ UPDATE creature_template SET MinLevelHealth=110050, MaxLevelHealth=110050 WHERE 
 UPDATE creature_template SET MinLevelHealth=9431, MaxLevelHealth=9431 WHERE Entry=20341;
 -- 20362, Iravar, Level 71, [4] Health: 359050, [4] ClassId: 1 (was HealthMultiplier: 50, Expansion: 1, MinLevelHealth: 6300, MaxLevelHealth: 6300)
 UPDATE creature_template SET MinLevelHealth=359050, MaxLevelHealth=359050 WHERE Entry=20362;
--- 20372, Jonathan Revah, Level 30, [4] Health: 737, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 2700, MaxLevelHealth: 2700)
-UPDATE creature_template SET MinLevelHealth=737, MaxLevelHealth=737 WHERE Entry=20372;
--- 20376, Jerry Carter, Level 25, [3] Health: 562, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 8 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 2100, MaxLevelHealth: 2100)
-UPDATE creature_template SET MinLevelHealth=562, MaxLevelHealth=562 WHERE Entry=20376;
 -- 20383, Enlae, Level 71, [9] Health: 359050, HpMulti: 50, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 50, Expansion: 1, MinLevelHealth: 6800, MaxLevelHealth: 6800)
 UPDATE creature_template SET MinLevelHealth=359050, MaxLevelHealth=359050 WHERE Entry=20383;
 -- 20384, Yula the Fair, Level 71, [10] Health: 359050, [10] ClassId: 1 (was HealthMultiplier: 50, Expansion: 1, MinLevelHealth: 6400, MaxLevelHealth: 6400)
@@ -9743,17 +9653,8 @@ UPDATE creature_template SET MinLevelHealth=3297, MaxLevelHealth=3297 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=1, MaxLevelHealth=1 WHERE Entry=20411;
 -- 20415, Bessy, Level 68, [4] Health: 9813, HpMulti: 1.5, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.5, Expansion: 1, MinLevelHealth: 9400, MaxLevelHealth: 9400)
 UPDATE creature_template SET MinLevelHealth=9813, MaxLevelHealth=9813 WHERE Entry=20415;
--- 20424, Hillsbrad Peasant, Level 10, [1] Health: 198, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
--- 20424, Hillsbrad Peasant, Level 11, [1] Health: 222, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
--- 20424, Hillsbrad Peasant, Level 12, [2] Health: 247, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4500, MaxLevelHealth: 6300)
-UPDATE creature_template SET MinLevelHealth=198, MaxLevelHealth=247 WHERE Entry=20424;
 -- 20431, Eclipse Point - Bloodcrystal Spell Orgin, Level 1, [0] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=20431;
--- 20433, Hillsbrad Farmer, Level 5, [5] Health: 102, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
--- 20433, Hillsbrad Farmer, Level 6, [3] Health: 120, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
--- 20433, Hillsbrad Farmer, Level 7, [1] Health: 137, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
--- 20433, Hillsbrad Farmer, Level 8, [2] Health: 156, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 1800, MaxLevelHealth: 28000)
-UPDATE creature_template SET MinLevelHealth=102, MaxLevelHealth=156 WHERE Entry=20433;
 -- 20448, Commander Ameer, Level 70, [11] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 7200, MaxLevelHealth: 7200)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=20448;
 -- 20449, Researcher Navuud, Level 70, [9] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5500, MaxLevelHealth: 5500)
@@ -9833,10 +9734,6 @@ UPDATE creature_template SET MinLevelHealth=17742, MaxLevelHealth=17742 WHERE En
 UPDATE creature_template SET MinLevelHealth=5233, MaxLevelHealth=5409 WHERE Entry=20516;
 -- 20520, Ethereum Prisoner, Level 71, [5] Health: 7181, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 2, Expansion: 1, MinLevelHealth: 9250, MaxLevelHealth: 9485)
 UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=7181, MaxLevelHealth=7181 WHERE Entry=20520;
--- 20541, Orc Prisoner (1), Level 69, [6] Health: 9127, [6] ClassId: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 8700, MaxLevelHealth: 8700)
-UPDATE creature_template SET MinLevelHealth=9127, MaxLevelHealth=9127 WHERE Entry=20541;
--- 20548, Thrall (1), Level 71, [0] Health: 143620, [0] ClassId: 1 (was HealthMultiplier: 20, Expansion: 1, MinLevelHealth: 37956, MaxLevelHealth: 37956)
-UPDATE creature_template SET MinLevelHealth=143620, MaxLevelHealth=143620 WHERE Entry=20548;
 -- 20551, Agent Araxes, Level 68, [1] Health: 6542, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.0406, Expansion: 1, MinLevelHealth: 2800, MaxLevelHealth: 2800)
 UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6542, MaxLevelHealth=6542 WHERE Entry=20551;
 -- 20561, Withered Corpse, Level 69, [3] Health: 6761, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
@@ -9867,18 +9764,6 @@ UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=3425, MaxLevelHe
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=20617;
 -- 20635, Razaani Light Orb, Level 1, [7] Health: 42, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=20635;
--- 20636, Ambassador Hellmaw (1), Level 72, [2] Health: 184500, [2] ClassId: 1 (was HealthMultiplier: 25, Expansion: 1, MinLevelHealth: 184500, MaxLevelHealth: 192000)
-UPDATE creature_template SET MaxLevelHealth=184500 WHERE Entry=20636;
--- 20637, Blackheart the Inciter (1), Level 72, [2] Health: 184500, [2] ClassId: 1 (was HealthMultiplier: 25, Expansion: 1, MinLevelHealth: 184500, MaxLevelHealth: 190500)
-UPDATE creature_template SET MaxLevelHealth=184500 WHERE Entry=20637;
--- 20653, Grandmaster Vorpil (1), Level 72, [3] Health: 138721, [3] ClassId: 2 (was HealthMultiplier: 23.5, Expansion: 1, MinLevelHealth: 138720, MaxLevelHealth: 138720)
-UPDATE creature_template SET MinLevelHealth=138721, MaxLevelHealth=138721 WHERE Entry=20653;
--- 20654, Invisible Target (1), Level 1, [1] Health: 57, [1] ClassId: 1 (was HealthMultiplier: 1.35, Expansion: 0, MinLevelHealth: 5000, MaxLevelHealth: 5000)
-UPDATE creature_template SET MinLevelHealth=57, MaxLevelHealth=57 WHERE Entry=20654;
--- 20657, Murmur (1), Level 72, [3] MaxHealth: 572873, [3] ClassId: 1 (was HealthMultiplier: 77.625, Expansion: 1, MinLevelHealth: 572872, MaxLevelHealth: 572872)
-UPDATE creature_template SET MinLevelHealth=572873, MaxLevelHealth=572873 WHERE Entry=20657;
--- 20659, Spy To'gun (1), Level 70, [0] Health: 9431, [0] ClassId: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 7600, MaxLevelHealth: 7600)
-UPDATE creature_template SET MinLevelHealth=9431, MaxLevelHealth=9431 WHERE Entry=20659;
 -- 20663, Void Portal (1), Level 70, [1] Health: 94, [1] ClassId: 1 (was HealthMultiplier: 0.0135, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
 UPDATE creature_template SET MinLevelHealth=94, MaxLevelHealth=94 WHERE Entry=20663;
 -- 20666, Blade's Edge - Orb Trigger 01, Level 60, [1] Health: 6722, HpMulti: 1.35, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 6900, MaxLevelHealth: 6900)
@@ -9995,8 +9880,6 @@ UPDATE creature_template SET MinLevelHealth=5409, MaxLevelHealth=5409 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=3662, MaxLevelHealth=3662 WHERE Entry=20876;
 -- 20877, Shattrath Refugee, Level 60, [1] Health: 3662, HpMulti: 1.2, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1.2, Expansion: 0, MinLevelHealth: 5500, MaxLevelHealth: 5500)
 UPDATE creature_template SET MinLevelHealth=3662, MaxLevelHealth=3662 WHERE Entry=20877;
--- 20885, Dalliah the Doomsayer, Level 72, [0] Health: 132840, HpMulti: 18, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 18, Expansion: 1, MinLevelHealth: 132480, MaxLevelHealth: 132480)
-UPDATE creature_template SET MinLevelHealth=132840, MaxLevelHealth=132840 WHERE Entry=20885;
 -- 20889, Ethereum Prisoner (Group Energy Ball), Level 70, [4] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 300, MaxLevelHealth: 300)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=20889;
 -- 20890, Siflaed Coldhammer, Level 60, [0] Health: 6104, HpMulti: 2, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 2, Expansion: 0, MinLevelHealth: 2800, MaxLevelHealth: 2800)
@@ -10015,8 +9898,6 @@ UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=20
 UPDATE creature_template SET MinLevelHealth=283500, MaxLevelHealth=283500 WHERE Entry=20899;
 -- 20903, Protectorate Nether Drake, Level 70, [6] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=20903;
--- 20904, Warden Mellichar, Level 72, [0] Health: 22140, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 38020, MaxLevelHealth: 38020)
-UPDATE creature_template SET MinLevelHealth=22140, MaxLevelHealth=22140 WHERE Entry=20904;
 -- 20907, Professor Dabiri, Level 69, [0] Health: 5409, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4900, MaxLevelHealth: 4900)
 UPDATE creature_template SET MinLevelHealth=5409, MaxLevelHealth=5409 WHERE Entry=20907;
 -- 20913, Tashar, Level 69, [5] Health: 5409, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6100, MaxLevelHealth: 6100)
@@ -10197,8 +10078,6 @@ UPDATE creature_template SET MinLevelHealth=17742, MaxLevelHealth=17742 WHERE En
 UPDATE creature_template SET MinLevelHealth=3941, MaxLevelHealth=3941 WHERE Entry=21157;
 -- 21158, Commander Skyshadow, Level 68, Health: 6542 (was HealthMultiplier: 1, MinLevelHealth: 4700, MaxLevelHealth: 4700)
 UPDATE creature_template SET MinLevelHealth=6542, MaxLevelHealth=6542 WHERE Entry=21158;
--- 21159, Containment Beam, Level 1, [87] Health: 42, [87] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=21159;
 -- 21160, Conjured Water Elemental, Level 70, [24] Health: 80000, [24] ClassId: 1 (was HealthMultiplier: 11.4515, Expansion: 1, MinLevelHealth: 53000, MaxLevelHealth: 53000)
 UPDATE creature_template SET MinLevelHealth=80000, MaxLevelHealth=80000 WHERE Entry=21160;
 -- 21171, Alandien, Level 70, Health: 72657 (was HealthMultiplier: 13, MinLevelHealth: 73000, MaxLevelHealth: 73000)
@@ -10207,8 +10086,6 @@ UPDATE creature_template SET MinLevelHealth=72657, MaxLevelHealth=72657 WHERE En
 UPDATE creature_template SET MinLevelHealth=2491, MaxLevelHealth=2491 WHERE Entry=21172;
 -- 21173, Zeth'Gor Quest Credit Marker, They Must Burn, Level 1, [0] Health: 42, [0] ClassId: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=21173;
--- 21174, Magtheridon, Level 73, [0] Health: 8346800, [0] ClassId: 1 (was HealthMultiplier: 1100, Expansion: 1, MinLevelHealth: 4818380, MaxLevelHealth: 4818380)
-UPDATE creature_template SET MinLevelHealth=8346800, MaxLevelHealth=8346800 WHERE Entry=21174;
 -- 21175, Magister Bloodhawk, Level 70, [19] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4400, MaxLevelHealth: 4400)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=21175;
 -- 21176, Bloodmaul Dire Wolf Trigger, Level 70, [2] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 9500, MaxLevelHealth: 9500)
@@ -10219,8 +10096,6 @@ UPDATE creature_template SET MinLevelHealth=83835, MaxLevelHealth=83835 WHERE En
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=21182;
 -- 21183, Oronok Torn-heart, Level 70, [1] Health: 55890, HpMulti: 10, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 10, Expansion: 1, MinLevelHealth: 13000, MaxLevelHealth: 13000)
 UPDATE creature_template SET MinLevelHealth=55890, MaxLevelHealth=55890 WHERE Entry=21183;
--- 21186, Arcane Warder Target, Level 1, [1] Health: 42, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 8, MaxLevelHealth: 8)
-UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=21186;
 -- 21188, Thadok, Level 65, [3] Health: 5914, [3] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4900, MaxLevelHealth: 4900)
 UPDATE creature_template SET MinLevelHealth=5914, MaxLevelHealth=5914 WHERE Entry=21188;
 -- 21192, Kugnar, Level 65, [5] Health: 5914, [5] ClassId: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5800, MaxLevelHealth: 5800)
@@ -10300,12 +10175,6 @@ UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entr
 -- 21300, Fel Corrupter, Level 66, [0] Health: 3669, HpMulti: 0.75, HealthScalingExpansion: 1, UnitClass: 2
 -- 21300, Fel Corrupter, Level 67, [0] Health: 3795, HpMulti: 0.75, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 0.75, Expansion: 1, MinLevelHealth: 3660, MaxLevelHealth: 3778)
 UPDATE creature_template SET MinLevelHealth=3669, MaxLevelHealth=3795 WHERE Entry=21300;
--- 21303, Defender Corpse, Level 68, [1] Health: 19626, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1
--- 21303, Defender Corpse, Level 69, [1] Health: 20283, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 8, MaxLevelHealth: 9)
-UPDATE creature_template SET MinLevelHealth=19626, MaxLevelHealth=20283 WHERE Entry=21303;
--- 21304, Warder Corpse, Level 68, [1] Health: 19626, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1
--- 21304, Warder Corpse, Level 69, [0] Health: 20283, HpMulti: 3, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 8, MaxLevelHealth: 9)
-UPDATE creature_template SET MinLevelHealth=19626, MaxLevelHealth=20283 WHERE Entry=21304;
 -- 21305, Mutant Horror, Level 67, [1] Health: 6326, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1
 -- 21305, Mutant Horror, Level 68, [1] Health: 6542, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6538, MaxLevelHealth: 6538)
 UPDATE creature_template SET MinLevelHealth=6326, MaxLevelHealth=6542 WHERE Entry=21305;
@@ -10327,16 +10196,6 @@ UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=4979, MaxLevelHealth=4979 WHERE Entry=21336;
 -- 21337, Illidari Shadowstalker, Level 69, [0] Health: 6761, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6716, MaxLevelHealth: 6716)
 UPDATE creature_template SET MinLevelHealth=6761, MaxLevelHealth=6761 WHERE Entry=21337;
--- 21341, Victor, Level 4, [0] Health: 83, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 42, MaxLevelHealth: 42)
-UPDATE creature_template SET MinLevelHealth=83, MaxLevelHealth=83 WHERE Entry=21341;
--- 21342, Alex, Level 4, [1] Health: 83, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 42, MaxLevelHealth: 42)
-UPDATE creature_template SET MinLevelHealth=83, MaxLevelHealth=83 WHERE Entry=21342;
--- 21343, Harvey, Level 4, [0] Health: 83, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4300, MaxLevelHealth: 4300)
-UPDATE creature_template SET MinLevelHealth=83, MaxLevelHealth=83 WHERE Entry=21343;
--- 21344, Phil, Level 4, [1] Health: 83, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 42, MaxLevelHealth: 42)
-UPDATE creature_template SET MinLevelHealth=83, MaxLevelHealth=83 WHERE Entry=21344;
--- 21345, Hugh, Level 4, [2] Health: 83, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 42, MaxLevelHealth: 42)
-UPDATE creature_template SET MinLevelHealth=83, MaxLevelHealth=83 WHERE Entry=21345;
 -- 21347, Shadowmoon Valley Tuber Node, Level 70, [9] Health: 4050, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 9250, MaxLevelHealth: 9250)
 UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=21347;
 -- 21348, Shadowmoon Trigger, Level 60, [4] Health: 4120, [4] ClassId: 1 (was HealthMultiplier: 1.35, Expansion: 1, MinLevelHealth: 6900, MaxLevelHealth: 6900)
@@ -10458,18 +10317,6 @@ UPDATE creature_template SET MinLevelHealth=3984, MaxLevelHealth=3984 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=3052, MaxLevelHealth=3052 WHERE Entry=21518;
 -- 21519, Death's Might, Level 68, [1] Health: 6542, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 6534, MaxLevelHealth: 6534)
 UPDATE creature_template SET MinLevelHealth=6542, MaxLevelHealth=6542 WHERE Entry=21519;
--- 21526, Gatewatcher Iron-Hand (1), Level 72, [2] Health: 164389, [2] ClassId: 1 (was HealthMultiplier: 22.275, Expansion: 1, MinLevelHealth: 164389, MaxLevelHealth: 164389)
-UPDATE creature_template SET MinLevelHealth=164390, MaxLevelHealth=164390 WHERE Entry=21526;
--- 21549, Bloodwarder Steward (1), Level 70, [0] Health: 28293, [0] ClassId: 1 (was HealthMultiplier: 5, Expansion: 1, MinLevelHealth: 28293, MaxLevelHealth: 28293)
-UPDATE creature_template SET HealthMultiplier=4.05 WHERE Entry=21549;
--- 21559, Laj (1), Level 72, [2] Health: 164353, [2] ClassId: 1 (was HealthMultiplier: 22.275, Expansion: 1, MinLevelHealth: 164389, MaxLevelHealth: 164389)
-UPDATE creature_template SET MinLevelHealth=164390, MaxLevelHealth=164390 WHERE Entry=21559;
--- 21560, Mutate Fear-Shrieker (1), Level 71, [0] Health: 29083, [0] ClassId: 1 (was HealthMultiplier: 2.6, Expansion: 1, MinLevelHealth: 18164, MaxLevelHealth: 18671)
-UPDATE creature_template SET HealthMultiplier=4.05, MinLevelHealth=28293, MaxLevelHealth=29083 WHERE Entry=21560;
--- 21561, Mutate Fleshlasher (1), Level 71, [0] Health: 7755, [0] ClassId: 1 (was HealthMultiplier: 0.945, Expansion: 1, MinLevelHealth: 6602, MaxLevelHealth: 6786)
-UPDATE creature_template SET HealthMultiplier=1.08, MinLevelHealth=7545, MaxLevelHealth=7755 WHERE Entry=21561;
--- 21562, Mutate Horror (1), Level 71, [1] Health: 28114, [1] ClassId: 1 (was HealthMultiplier: 2.6, Expansion: 1, MinLevelHealth: 18164, MaxLevelHealth: 18671)
-UPDATE creature_template SET HealthMultiplier=3.915, MinLevelHealth=27350, MaxLevelHealth=28114 WHERE Entry=21562;
 -- 21632, Nether Cloud, Level 1, Health: 42 (was HealthMultiplier: 1, MinLevelHealth: 8, MaxLevelHealth: 8)
 UPDATE creature_template SET MinLevelHealth=42, MaxLevelHealth=42 WHERE Entry=21632;
 -- 21636, Vengeful Draenei, Level 65, Health: 5914 (was HealthMultiplier: 1, MinLevelHealth: 6000, MaxLevelHealth: 6000)
@@ -11153,8 +11000,6 @@ UPDATE creature_template SET MinLevelHealth=4253, MaxLevelHealth=4253 WHERE Entr
 UPDATE creature_template SET MinLevelHealth=4050, MaxLevelHealth=4050 WHERE Entry=22923;
 -- 22924, Arthorn Windsong, Level 70, [0] Health: 5589, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 2 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 5300, MaxLevelHealth: 5300)
 UPDATE creature_template SET MinLevelHealth=5589, MaxLevelHealth=5589 WHERE Entry=22924;
--- 22927, Ethereum Prisoner (Dungeon Energy Ball), Level 70, [7] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 35, Expansion: 1, MinLevelHealth: 244510, MaxLevelHealth: 244510)
-UPDATE creature_template SET HealthMultiplier=1, MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=22927;
 -- 22931, Gorrim, Level 65, [0] Health: 10572, HpMulti: 3, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 3, Expansion: 1, MinLevelHealth: 2500, MaxLevelHealth: 2500)
 UPDATE creature_template SET MinLevelHealth=10572, MaxLevelHealth=10572 WHERE Entry=22931;
 -- 22934, Black Temple Battle Sensor, Level 1, [7] Health: 42, HpMulti: 1, HealthScalingExpansion: 0, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 0, MinLevelHealth: 25, MaxLevelHealth: 27)
@@ -11276,19 +11121,6 @@ UPDATE creature_template SET MinLevelHealth=29515, MaxLevelHealth=29515 WHERE En
 UPDATE creature_template SET MinLevelHealth=7181, MaxLevelHealth=7181 WHERE Entry=23166;
 -- 23174, Crystalfused Miner, Level 70, [14] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 4305, MaxLevelHealth: 4305)
 UPDATE creature_template SET MinLevelHealth=6986, MaxLevelHealth=6986 WHERE Entry=23174;
--- 23175, Tarren Mill Guardsman, Level 68, [3] Health: 18972, [3] ClassId: 1 (was HealthMultiplier: 2.9789, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=18345, MaxLevelHealth=18972 WHERE Entry=23175;
--- 23176, Tarren Mill Guardsman, Level 67, [3] Health: 18345, [3] ClassId: 1 (was HealthMultiplier: 2.9789, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=18345, MaxLevelHealth=18972 WHERE Entry=23176;
--- 23177, Tarren Mill Lookout, Level 67, [0] Health: 14674, [0] ClassId: 2
--- 23177, Tarren Mill Lookout, Level 68, [1] Health: 15176, [1] ClassId: 2 (was HealthMultiplier: 3.7241, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=14674, MaxLevelHealth=15176 WHERE Entry=23177;
--- 23178, Tarren Mill Lookout, Level 67, [1] Health: 14674, [1] ClassId: 2 (was HealthMultiplier: 3.7241, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=14674, MaxLevelHealth=15176 WHERE Entry=23178;
--- 23179, Tarren Mill Protector, Level 67, [2] Health: 14674, [2] ClassId: 2 (was HealthMultiplier: 3.7241, Expansion: 1, MinLevelHealth: 5000, MaxLevelHealth: 5000)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=14674, MaxLevelHealth=15176 WHERE Entry=23179;
--- 23180, Tarren Mill Protector, Level 68, [2] Health: 15176, [2] ClassId: 2 (was HealthMultiplier: 3.9018, Expansion: 1, MinLevelHealth: 1034, MaxLevelHealth: 1034)
-UPDATE creature_template SET HealthMultiplier=2.9, MinLevelHealth=14674, MaxLevelHealth=15176 WHERE Entry=23180;
 -- 23199, Gan'arg Underling, Level 72, [5] Health: 59040, HpMulti: 8, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 8, Expansion: 1, MinLevelHealth: 25, MaxLevelHealth: 27)
 UPDATE creature_template SET MinLevelHealth=59040, MaxLevelHealth=59040 WHERE Entry=23199;
 -- 23208, Skyguard Pyrotechnician, Level 70, [3] Health: 6986, HpMulti: 1, HealthScalingExpansion: 1, UnitClass: 1 (was HealthMultiplier: 1, Expansion: 1, MinLevelHealth: 7400, MaxLevelHealth: 7400)
